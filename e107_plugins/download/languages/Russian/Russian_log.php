@@ -25,14 +25,19 @@
  */
 
 // TODO: Some message meanings not currently known
-define("LAN_AL_DOWNL_01", "Архив файлов - настройки изменены");
-define("LAN_AL_DOWNL_02", "Архив файлов - изменены настройки загрузок");
-define("LAN_AL_DOWNL_03", "Архив файлов - добавлена квота");
-define("LAN_AL_DOWNL_04", "Архив файлов - log 04");
-define("LAN_AL_DOWNL_05", "Архив файлов - log 05");
-define("LAN_AL_DOWNL_06", "Архив файлов - log 06");
-define("LAN_AL_DOWNL_07", "Архив файлов - log 07");
-define("LAN_AL_DOWNL_08", "Архив файлов - log 08");
-define("LAN_AL_DOWNL_09", "Архив файлов - log 09");
-define("LAN_AL_DOWNL_10", "Архив файлов - обновление квот");
-define("LAN_AL_DOWNL_11", "Архив файлов - удаление квот");
+
+
+
+return [
+    'LAN_AL_DOWNL_01' => "Архив файлов - настройки изменены",
+    'LAN_AL_DOWNL_02' => "Архив файлов - изменены настройки загрузок",
+    'LAN_AL_DOWNL_03' => "Архив файлов - добавлена квота",
+    'LAN_AL_DOWNL_04' => "Архив файлов - log 04",
+    'LAN_AL_DOWNL_05' => "Архив файлов - log 05",
+    'LAN_AL_DOWNL_06' => "Архив файлов - log 06",
+    'LAN_AL_DOWNL_07' => "Архив файлов - log 07",
+    'LAN_AL_DOWNL_08' => "Архив файлов - log 08",
+    'LAN_AL_DOWNL_09' => "Архив файлов - log 09",
+    'LAN_AL_DOWNL_10' => "Архив файлов - обновление квот",
+    'LAN_AL_DOWNL_11' => "Архив файлов - удаление квот",
+];

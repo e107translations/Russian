@@ -8,8 +8,10 @@
  *
  */
 
-define("LAN_PLUGIN_BANNER_NAME", "Баннеры");
-define("LAN_PLUGIN_BANNER_DESCRIPTION", "Добавляет рекламные баннеры");
-define("LAN_PLUGIN_BANNER_PERMISSION", "Баннеры, клиенты и кампании, включая баннерные файлы HTML и JavaScript");
 
-?>
+
+return [
+    'LAN_PLUGIN_BANNER_NAME' => "Баннеры",
+    'LAN_PLUGIN_BANNER_DESCRIPTION' => "Добавляет рекламные баннеры",
+    'LAN_PLUGIN_BANNER_PERMISSION' => "Баннеры, клиенты и кампании, включая баннерные файлы HTML и JavaScript",
+];

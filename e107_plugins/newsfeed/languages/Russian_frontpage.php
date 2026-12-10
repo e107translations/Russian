@@ -4,5 +4,9 @@
 // Generated for e107 v2.x by the Multi-Language Plugin
 // https://github.com/e107inc/multilan
 
-define("NWSF_FP_1", "Ленты новостей");
-define("NWSF_FP_2", "Главная страница");
+
+
+return [
+    'NWSF_FP_1' => "Ленты новостей",
+    'NWSF_FP_2' => "Главная страница",
+];

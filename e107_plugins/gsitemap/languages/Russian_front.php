@@ -1,4 +1,7 @@
 <?php
 
-define("GSLAN_Name", "Карта сайта");
-?>
+
+
+return [
+    'GSLAN_Name' => "Карта сайта",
+];

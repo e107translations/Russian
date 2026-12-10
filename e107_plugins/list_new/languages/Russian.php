@@ -4,6 +4,7 @@
 // Generated for e107 v2.x by the Multi-Language Plugin
 // https://github.com/e107inc/multilan
 
+define("PAGE_NAME", "Новое на сайте");
 define("LIST_MENU_1", "Последние добавления");
 define("LIST_MENU_2", "по");
 define("LIST_MENU_3", "на");

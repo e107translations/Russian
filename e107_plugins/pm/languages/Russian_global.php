@@ -27,4 +27,5 @@ define("LAN_PLUGIN_PM_READ", "Читать");
 define("LAN_PLUGIN_PM_DEL", "Удалить ЛС");
 define("LAN_PLUGIN_PM_ATTACHMENT", "Вложения");
 define("LAN_PLUGIN_PM_SIZE", "Размер");
+define("LAN_PLUGIN_PM_PERMISSION", "Настройки, квоты и очистка личных сообщений, а также чтение сообщений всех пользователей");
 ?>

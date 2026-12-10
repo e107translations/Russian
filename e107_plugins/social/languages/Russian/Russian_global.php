@@ -12,3 +12,4 @@ define("LAN_PLUGIN_SOCIAL_SIGNIN", "Войти с помощью:");
 define("LAN_PLUGIN_SOCIAL_XUP_SIGNUP", "С аккаунтом от [x]");
 define("LAN_PLUGIN_SOCIAL_XUP_REG", "Регистрация через [x]");
 define("LAN_PLUGIN_SOCIAL_NAME", "Соцсети");
+define("LAN_PLUGIN_SOCIAL_PERMISSION", "Поставщики входа через соцсети, ссылки сайта на соцсети, а также настройки публикации и виджетов");

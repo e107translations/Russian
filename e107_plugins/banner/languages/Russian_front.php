@@ -23,3 +23,6 @@ define("BANNERLAN_30", "Неограниченно");
 define("BANNERLAN_31", "Не применимо");
 define("BANNERLAN_35", "Переходов с IP-адресов");
 define("BANNERLAN_39", "Этому баннеру не назначено изображение.");
+define("BANNERLAN_STATS_VISIBILITY", "Видимость");
+define("BANNERLAN_STATS_START", "Начало");
+define("BANNERLAN_STATS_END", "Окончание");

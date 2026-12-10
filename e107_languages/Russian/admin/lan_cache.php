@@ -34,4 +34,5 @@ define("CACLAN_27", "Очитстить кэш браузера");
 define("CACLAN_28", "Кэш JS/CSS файлов");
 define("CACLAN_29", "Объеденить кэш JS и CSS файлов");
 define("CACLAN_30", "Очистить кэш JS/CSS файлов");
+define("CACLAN_EMPTY_SOURCE", "Очистить кэш исходного кода");
 ?>

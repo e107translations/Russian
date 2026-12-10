@@ -52,5 +52,6 @@ define("UPLLAN_66", "Ошибка пути к скачиванию");
 define("UPLLAN_68", "Ошибка SQL:");
 define("UPLLAN_69", "Импортировано");
 define("UPLLAN_70", "Отправлено в [x]");
+define("UPLLAN_ACTIVATION_REFUSED_OWNER_MISSING", "Плагин [x] не установлен или не принимает загрузки - активация невозможна.");
 
 ?>

@@ -1,37 +1,37 @@
-# Russian language pack — update to e107 2.3.14
+# Russian language pack — master (e107 2.4)
 
-Generated (UTC): 2026-12-10-1038
+Date and time (UTC): 2026-12-10 11:41
 
 ## SHAs
 
 | Item | SHA |
 |---|---|
-| `master` before | `8de7d6fb495e9d51cf0d258376abb1ec4e52f1c2` |
-| `v2.3.14` branch head | `39fd7e7cf2879fca42045fbb30ae830dad47f6ed` |
-| `e107inc/e107` tag `v2.3.14` (commit) | `161b3d06b4251f25fa476a4ae7df36eb63995926` |
-| `e107inc/e107` tag `v2.3.14` (annotated tag object) | `4c2f2dcb96b636b60fffb3ae692b4cb0c7d62c41` |
+| master before | `d2237584b6f825bd41a4827a75f974df5b932cc4` |
+| master pack head (before audit commit) | `ed6703c4b5927372dec0923b9232fb2efaa2e4f6` |
+| e107inc/e107 master | `8e098c9c378225c8e0d1685e8f28fe4a89684258` |
+| e107translations/Slovak master | `5e7cb92f3fbb343352d6b9801b5e9e4587ab4c55` |
+| e107sk/Czech master | `2d786957d1a1b52c4476fb3fdf0b67ad909580ed` |
+| e107translations/Russian v2.3.14 | `96d6944d80755bcdc2620f4eba49580c45801bd0` |
 
 ## Totals
 
-- Files added: 8
-- Keys added to existing files: 268
-- Keys in new files: 30
-- Placeholder fixes: 14
-- Obsolete keys (Russian only, not deleted): 91
-- Obsolete files (Russian only, not deleted): 21
+- Files converted to the array format: 163
+- Files added: 2 (95 keys)
+- Keys added to existing files: 114
+- Placeholder fixes: 2
+- Obsolete define-format files deleted: 18
+- Obsolete keys kept: 114 in 24 files
 
-## Method
+## Format
 
-- Every English and Russian language file was included in an isolated PHP 8.3 process; constants were read with `get_defined_constants()` before and after the include (no regex).
-- Constants a file references but does not define (e.g. `e_ADMIN`, `e_QUERY`) were stubbed for that process only and are not counted as keys.
-- Placeholder comparison covers `%s`, `%d`, `%1$s`, `[x]`/`[y]`/`[z]`, `{TOKEN}`, `[` `]` link markers and HTML tag names.
-- Admin help files (`admin/help/*.php`) define no constants; they were included but not compared for text.
+- Upstream English `master` and Slovak `master`: `<?php`, comment header, `return [` with `    'KEY' => "value",` (single-quoted keys, double-quoted values, 4-space indent), `];`.
+- Russian files follow that format. The existing Russian file header is kept; `setlocale()` in `Russian.php` stays above `return [`, as in English and Slovak.
 
 ## Path mapping
 
-Rule: replace `English` with `Russian` in the directory and the file name. Scope: `e107_languages/English/`, `e107_plugins/*/languages/`, `e107_themes/*/languages/`.
+Rule: replace `English` with `Russian` in directory and file name. Scope: `e107_languages/English/`, `e107_plugins/*/languages/`, `e107_themes/*/languages/`. Left out: `e107_tests/` (test data).
 
-| English (v2.3.14) | Russian | Status |
+| English (master) | Russian | Status |
 |---|---|---|
 | `e107_languages/English/English.php` | `e107_languages/Russian/Russian.php` | exists |
 | `e107_languages/English/admin/help/admin_log.php` | `e107_languages/Russian/admin/help/admin_log.php` | exists |
@@ -46,7 +46,6 @@ Rule: replace `English` with `Russian` in the directory and the file name. Scope
 | `e107_languages/English/admin/help/filemanager.php` | `e107_languages/Russian/admin/help/filemanager.php` | exists |
 | `e107_languages/English/admin/help/frontpage.php` | `e107_languages/Russian/admin/help/frontpage.php` | exists |
 | `e107_languages/English/admin/help/image.php` | `e107_languages/Russian/admin/help/image.php` | exists |
-| `e107_languages/English/admin/help/index.html` | `e107_languages/Russian/admin/help/index.html` | exists |
 | `e107_languages/English/admin/help/language.php` | `e107_languages/Russian/admin/help/language.php` | exists |
 | `e107_languages/English/admin/help/links.php` | `e107_languages/Russian/admin/help/links.php` | exists |
 | `e107_languages/English/admin/help/mailout.php` | `e107_languages/Russian/admin/help/mailout.php` | exists |
@@ -69,7 +68,7 @@ Rule: replace `English` with `Russian` in the directory and the file name. Scope
 | `e107_languages/English/admin/lan_banlist.php` | `e107_languages/Russian/admin/lan_banlist.php` | exists |
 | `e107_languages/English/admin/lan_cache.php` | `e107_languages/Russian/admin/lan_cache.php` | exists |
 | `e107_languages/English/admin/lan_cpage.php` | `e107_languages/Russian/admin/lan_cpage.php` | exists |
-| `e107_languages/English/admin/lan_credits.php` | `e107_languages/Russian/admin/lan_credits.php` | added |
+| `e107_languages/English/admin/lan_credits.php` | `e107_languages/Russian/admin/lan_credits.php` | exists |
 | `e107_languages/English/admin/lan_cron.php` | `e107_languages/Russian/admin/lan_cron.php` | exists |
 | `e107_languages/English/admin/lan_db.php` | `e107_languages/Russian/admin/lan_db.php` | exists |
 | `e107_languages/English/admin/lan_db_verify.php` | `e107_languages/Russian/admin/lan_db_verify.php` | exists |
@@ -83,6 +82,7 @@ Rule: replace `English` with `Russian` in the directory and the file name. Scope
 | `e107_languages/English/admin/lan_footer.php` | `e107_languages/Russian/admin/lan_footer.php` | exists |
 | `e107_languages/English/admin/lan_frontpage.php` | `e107_languages/Russian/admin/lan_frontpage.php` | exists |
 | `e107_languages/English/admin/lan_header.php` | `e107_languages/Russian/admin/lan_header.php` | exists |
+| `e107_languages/English/admin/lan_history.php` | `e107_languages/Russian/admin/lan_history.php` | added |
 | `e107_languages/English/admin/lan_image.php` | `e107_languages/Russian/admin/lan_image.php` | exists |
 | `e107_languages/English/admin/lan_lancheck.php` | `e107_languages/Russian/admin/lan_lancheck.php` | exists |
 | `e107_languages/English/admin/lan_language.php` | `e107_languages/Russian/admin/lan_language.php` | exists |
@@ -97,6 +97,7 @@ Rule: replace `English` with `Russian` in the directory and the file name. Scope
 | `e107_languages/English/admin/lan_phpinfo.php` | `e107_languages/Russian/admin/lan_phpinfo.php` | exists |
 | `e107_languages/English/admin/lan_plugin.php` | `e107_languages/Russian/admin/lan_plugin.php` | exists |
 | `e107_languages/English/admin/lan_prefs.php` | `e107_languages/Russian/admin/lan_prefs.php` | exists |
+| `e107_languages/English/admin/lan_privacy.php` | `e107_languages/Russian/admin/lan_privacy.php` | added |
 | `e107_languages/English/admin/lan_search.php` | `e107_languages/Russian/admin/lan_search.php` | exists |
 | `e107_languages/English/admin/lan_theme.php` | `e107_languages/Russian/admin/lan_theme.php` | exists |
 | `e107_languages/English/admin/lan_ugflag.php` | `e107_languages/Russian/admin/lan_ugflag.php` | exists |
@@ -152,7 +153,7 @@ Rule: replace `English` with `Russian` in the directory and the file name. Scope
 | `e107_plugins/banner/languages/English_admin.php` | `e107_plugins/banner/languages/Russian_admin.php` | exists |
 | `e107_plugins/banner/languages/English_front.php` | `e107_plugins/banner/languages/Russian_front.php` | exists |
 | `e107_plugins/banner/languages/English_global.php` | `e107_plugins/banner/languages/Russian_global.php` | exists |
-| `e107_plugins/banner/languages/English_menu_banner.php` | `e107_plugins/banner/languages/Russian_menu_banner.php` | added |
+| `e107_plugins/banner/languages/English_menu_banner.php` | `e107_plugins/banner/languages/Russian_menu_banner.php` | exists |
 | `e107_plugins/blogcalendar_menu/languages/English.php` | `e107_plugins/blogcalendar_menu/languages/Russian.php` | exists |
 | `e107_plugins/chatbox_menu/languages/English/English.php` | `e107_plugins/chatbox_menu/languages/Russian/Russian.php` | exists |
 | `e107_plugins/chatbox_menu/languages/English/English_global.php` | `e107_plugins/chatbox_menu/languages/Russian/Russian_global.php` | exists |
@@ -192,7 +193,7 @@ Rule: replace `English` with `Russian` in the directory and the file name. Scope
 | `e107_plugins/list_new/languages/English_admin_list_new.php` | `e107_plugins/list_new/languages/Russian_admin_list_new.php` | exists |
 | `e107_plugins/list_new/languages/English_global.php` | `e107_plugins/list_new/languages/Russian_global.php` | exists |
 | `e107_plugins/login_menu/languages/English.php` | `e107_plugins/login_menu/languages/Russian.php` | exists |
-| `e107_plugins/navigation/languages/English/English_global.php` | `e107_plugins/navigation/languages/Russian/Russian_global.php` | added |
+| `e107_plugins/navigation/languages/English/English_global.php` | `e107_plugins/navigation/languages/Russian/Russian_global.php` | exists |
 | `e107_plugins/newforumposts_main/languages/English.php` | `e107_plugins/newforumposts_main/languages/Russian.php` | exists |
 | `e107_plugins/news/languages/English.php` | `e107_plugins/news/languages/Russian.php` | exists |
 | `e107_plugins/news/languages/English_admin.php` | `e107_plugins/news/languages/Russian_admin.php` | exists |
@@ -216,140 +217,247 @@ Rule: replace `English` with `Russian` in the directory and the file name. Scope
 | `e107_plugins/poll/languages/English_global.php` | `e107_plugins/poll/languages/Russian_global.php` | exists |
 | `e107_plugins/rss_menu/languages/English_admin_rss_menu.php` | `e107_plugins/rss_menu/languages/Russian_admin_rss_menu.php` | exists |
 | `e107_plugins/rss_menu/languages/English_global.php` | `e107_plugins/rss_menu/languages/Russian_global.php` | exists |
-| `e107_plugins/signin/languages/English/English_front.php` | `e107_plugins/signin/languages/Russian/Russian_front.php` | added |
+| `e107_plugins/signin/languages/English/English_front.php` | `e107_plugins/signin/languages/Russian/Russian_front.php` | exists |
 | `e107_plugins/siteinfo/languages/English.php` | `e107_plugins/siteinfo/languages/Russian.php` | exists |
 | `e107_plugins/social/languages/English/English_admin.php` | `e107_plugins/social/languages/Russian/Russian_admin.php` | exists |
 | `e107_plugins/social/languages/English/English_front.php` | `e107_plugins/social/languages/Russian/Russian_front.php` | exists |
 | `e107_plugins/social/languages/English/English_global.php` | `e107_plugins/social/languages/Russian/Russian_global.php` | exists |
-| `e107_plugins/tagcloud/languages/English/English_admin.php` | `e107_plugins/tagcloud/languages/Russian/Russian_admin.php` | added |
+| `e107_plugins/tagcloud/languages/English/English_admin.php` | `e107_plugins/tagcloud/languages/Russian/Russian_admin.php` | exists |
 | `e107_plugins/tagcloud/languages/English/English_global.php` | `e107_plugins/tagcloud/languages/Russian/Russian_global.php` | exists |
 | `e107_plugins/tinymce4/languages/English_admin.php` | `e107_plugins/tinymce4/languages/Russian_admin.php` | exists |
 | `e107_plugins/user/languages/English.php` | `e107_plugins/user/languages/Russian.php` | exists |
 | `e107_plugins/user/languages/English_global.php` | `e107_plugins/user/languages/Russian_global.php` | exists |
-| `e107_themes/_blank/languages/English.php` | `e107_themes/_blank/languages/Russian.php` | added |
+| `e107_themes/_blank/languages/English.php` | `e107_themes/_blank/languages/Russian.php` | exists |
 | `e107_themes/bootstrap3/languages/English_admin.php` | `e107_themes/bootstrap3/languages/Russian_admin.php` | exists |
-| `e107_themes/bootstrap5/languages/English.php` | `e107_themes/bootstrap5/languages/Russian.php` | added |
-| `e107_themes/bootstrap5/languages/English_admin.php` | `e107_themes/bootstrap5/languages/Russian_admin.php` | added |
+| `e107_themes/bootstrap5/languages/English.php` | `e107_themes/bootstrap5/languages/Russian.php` | exists |
+| `e107_themes/bootstrap5/languages/English_admin.php` | `e107_themes/bootstrap5/languages/Russian_admin.php` | exists |
+| `e107_languages/English/admin/help/index.html` | `e107_languages/Russian/admin/help/index.html` | exists |
 
-Left out (not language files of core, plugins or themes):
+## Files converted (163)
 
-- `e107_docs/help/English/` (21 files)
-- `e107_images/ranks/` (3 files)
-- `e107_plugins/forum/images/dark/` (5 files)
-- `e107_plugins/forum/images/icons/` (5 files)
-- `e107_plugins/forum/images/lite/` (5 files)
-- `e107_tests/tests/_data/basic-light/languages/` (1 files)
-- `e107_tests/tests/_data/testcore/languages/` (1 files)
-- `e107_tests/tests/_data/testkubrick/languages/` (1 files)
+Every converted file was checked: `php -l`, include in an isolated PHP process, returned array identical (keys, order, values) to the constants the old file defined.
+
+- `e107_languages/Russian/Russian.php` (130 keys)
+- `e107_languages/Russian/admin/lan_admin.php` (426 keys)
+- `e107_languages/Russian/admin/lan_admin_log.php` (91 keys)
+- `e107_languages/Russian/admin/lan_administrator.php` (39 keys)
+- `e107_languages/Russian/admin/lan_banlist.php` (134 keys)
+- `e107_languages/Russian/admin/lan_cache.php` (26 keys)
+- `e107_languages/Russian/admin/lan_cpage.php` (46 keys)
+- `e107_languages/Russian/admin/lan_cron.php` (106 keys)
+- `e107_languages/Russian/admin/lan_db.php` (135 keys)
+- `e107_languages/Russian/admin/lan_db_verify.php` (21 keys)
+- `e107_languages/Russian/admin/lan_docs.php` (5 keys)
+- `e107_languages/Russian/admin/lan_e107_update.php` (39 keys)
+- `e107_languages/Russian/admin/lan_emoticon.php` (28 keys)
+- `e107_languages/Russian/admin/lan_eurl.php` (82 keys)
+- `e107_languages/Russian/admin/lan_fileinspector.php` (70 keys)
+- `e107_languages/Russian/admin/lan_filemanager.php` (25 keys)
+- `e107_languages/Russian/admin/lan_fla.php` (11 keys)
+- `e107_languages/Russian/admin/lan_footer.php` (20 keys)
+- `e107_languages/Russian/admin/lan_frontpage.php` (12 keys)
+- `e107_languages/Russian/admin/lan_header.php` (6 keys)
+- `e107_languages/Russian/admin/lan_image.php` (180 keys)
+- `e107_languages/Russian/admin/lan_lancheck.php` (36 keys)
+- `e107_languages/Russian/admin/lan_language.php` (58 keys)
+- `e107_languages/Russian/admin/lan_links.php` (33 keys)
+- `e107_languages/Russian/admin/lan_log_messages.php` (231 keys)
+- `e107_languages/Russian/admin/lan_mailout.php` (248 keys)
+- `e107_languages/Russian/admin/lan_menus.php` (44 keys)
+- `e107_languages/Russian/admin/lan_message.php` (13 keys)
+- `e107_languages/Russian/admin/lan_meta.php` (10 keys)
+- `e107_languages/Russian/admin/lan_newspost.php` (128 keys)
+- `e107_languages/Russian/admin/lan_notify.php` (30 keys)
+- `e107_languages/Russian/admin/lan_phpinfo.php` (8 keys)
+- `e107_languages/Russian/admin/lan_plugin.php` (258 keys)
+- `e107_languages/Russian/admin/lan_prefs.php` (275 keys)
+- `e107_languages/Russian/admin/lan_search.php` (33 keys)
+- `e107_languages/Russian/admin/lan_theme.php` (113 keys)
+- `e107_languages/Russian/admin/lan_ugflag.php` (6 keys)
+- `e107_languages/Russian/admin/lan_updateadmin.php` (7 keys)
+- `e107_languages/Russian/admin/lan_upload.php` (43 keys)
+- `e107_languages/Russian/admin/lan_userclass2.php` (48 keys)
+- `e107_languages/Russian/admin/lan_users.php` (215 keys)
+- `e107_languages/Russian/admin/lan_users_extended.php` (95 keys)
+- `e107_languages/Russian/admin/lan_validator.php` (22 keys)
+- `e107_languages/Russian/admin/lan_wmessage.php` (7 keys)
+- `e107_languages/Russian/lan_comment.php` (65 keys)
+- `e107_languages/Russian/lan_contact.php` (25 keys)
+- `e107_languages/Russian/lan_date.php` (23 keys)
+- `e107_languages/Russian/lan_email.php` (23 keys)
+- `e107_languages/Russian/lan_error.php` (51 keys)
+- `e107_languages/Russian/lan_form_handler.php` (18 keys)
+- `e107_languages/Russian/lan_fpw.php` (35 keys)
+- `e107_languages/Russian/lan_installer.php` (108 keys)
+- `e107_languages/Russian/lan_library_manager.php` (20 keys)
+- `e107_languages/Russian/lan_login.php` (37 keys)
+- `e107_languages/Russian/lan_mail_handler.php` (7 keys)
+- `e107_languages/Russian/lan_membersonly.php` (6 keys)
+- `e107_languages/Russian/lan_news.php` (29 keys)
+- `e107_languages/Russian/lan_notify.php` (15 keys)
+- `e107_languages/Russian/lan_np.php` (13 keys)
+- `e107_languages/Russian/lan_online.php` (49 keys)
+- `e107_languages/Russian/lan_page.php` (14 keys)
+- `e107_languages/Russian/lan_print.php` (4 keys)
+- `e107_languages/Russian/lan_rate.php` (18 keys)
+- `e107_languages/Russian/lan_ren_help.php` (65 keys)
+- `e107_languages/Russian/lan_search.php` (92 keys)
+- `e107_languages/Russian/lan_signup.php` (108 keys)
+- `e107_languages/Russian/lan_sitedown.php` (3 keys)
+- `e107_languages/Russian/lan_sitelinks.php` (1 keys)
+- `e107_languages/Russian/lan_submitnews.php` (19 keys)
+- `e107_languages/Russian/lan_top.php` (14 keys)
+- `e107_languages/Russian/lan_upload.php` (38 keys)
+- `e107_languages/Russian/lan_upload_handler.php` (19 keys)
+- `e107_languages/Russian/lan_user.php` (110 keys)
+- `e107_languages/Russian/lan_user_extended.php` (44 keys)
+- `e107_languages/Russian/lan_user_select.php` (6 keys)
+- `e107_languages/Russian/lan_userclass.php` (13 keys)
+- `e107_languages/Russian/lan_userposts.php` (17 keys)
+- `e107_languages/Russian/lan_usersettings.php` (84 keys)
+- `e107_plugins/_blank/languages/Russian/Russian_global.php` (3 keys)
+- `e107_plugins/alt_auth/languages/Russian/Russian_log.php` (3 keys)
+- `e107_plugins/alt_auth/languages/Russian/admin_alt_auth.php` (96 keys)
+- `e107_plugins/alt_auth/languages/Russian/admin_e107db_conf.php` (7 keys)
+- `e107_plugins/alt_auth/languages/Russian/admin_importdb_conf.php` (4 keys)
+- `e107_plugins/alt_auth/languages/Russian/admin_ldap_conf.php` (17 keys)
+- `e107_plugins/alt_auth/languages/Russian/admin_otherdb_conf.php` (17 keys)
+- `e107_plugins/alt_auth/languages/Russian/admin_radius_conf.php` (7 keys)
+- `e107_plugins/banner/languages/Russian_admin.php` (33 keys)
+- `e107_plugins/banner/languages/Russian_front.php` (17 keys)
+- `e107_plugins/banner/languages/Russian_global.php` (3 keys)
+- `e107_plugins/blogcalendar_menu/languages/Russian.php` (7 keys)
+- `e107_plugins/chatbox_menu/languages/Russian/Russian.php` (22 keys)
+- `e107_plugins/chatbox_menu/languages/Russian/Russian_global.php` (14 keys)
+- `e107_plugins/chatbox_menu/languages/Russian/admin_chatbox_menu.php` (19 keys)
+- `e107_plugins/comment_menu/languages/Russian.php` (11 keys)
+- `e107_plugins/download/languages/Russian/Russian_admin.php` (158 keys)
+- `e107_plugins/download/languages/Russian/Russian_front.php` (36 keys)
+- `e107_plugins/download/languages/Russian/Russian_global.php` (8 keys)
+- `e107_plugins/download/languages/Russian/Russian_log.php` (11 keys)
+- `e107_plugins/faqs/languages/Russian/Russian_admin.php` (41 keys)
+- `e107_plugins/faqs/languages/Russian/Russian_front.php` (16 keys)
+- `e107_plugins/faqs/languages/Russian/Russian_global.php` (6 keys)
+- `e107_plugins/featurebox/languages/Russian_admin_featurebox.php` (19 keys)
+- `e107_plugins/featurebox/languages/Russian_global.php` (5 keys)
+- `e107_plugins/forum/languages/Russian/Russian_admin.php` (127 keys)
+- `e107_plugins/forum/languages/Russian/Russian_front.php` (259 keys)
+- `e107_plugins/forum/languages/Russian/Russian_global.php` (10 keys)
+- `e107_plugins/forum/languages/Russian/Russian_menu.php` (15 keys)
+- `e107_plugins/forum/languages/Russian/Russian_notify.php` (27 keys)
+- `e107_plugins/forum/languages/Russian/Russian_search.php` (3 keys)
+- `e107_plugins/gallery/languages/Russian/Russian_admin.php` (69 keys)
+- `e107_plugins/gallery/languages/Russian/Russian_front.php` (2 keys)
+- `e107_plugins/gallery/languages/Russian/Russian_global.php` (6 keys)
+- `e107_plugins/gsitemap/languages/Russian_admin.php` (32 keys)
+- `e107_plugins/gsitemap/languages/Russian_front.php` (1 keys)
+- `e107_plugins/gsitemap/languages/Russian_global.php` (2 keys)
+- `e107_plugins/gsitemap/languages/Russian_log.php` (4 keys)
+- `e107_plugins/hero/languages/Russian/Russian_admin.php` (15 keys)
+- `e107_plugins/hero/languages/Russian/Russian_global.php` (3 keys)
+- `e107_plugins/import/languages/Russian_admin.php` (72 keys)
+- `e107_plugins/import/languages/Russian_global.php` (3 keys)
+- `e107_plugins/linkwords/languages/Russian_admin.php` (36 keys)
+- `e107_plugins/linkwords/languages/Russian_global.php` (2 keys)
+- `e107_plugins/linkwords/languages/Russian_log.php` (6 keys)
+- `e107_plugins/list_new/languages/Russian.php` (52 keys)
+- `e107_plugins/list_new/languages/Russian_admin_list_new.php` (90 keys)
+- `e107_plugins/list_new/languages/Russian_global.php` (2 keys)
+- `e107_plugins/login_menu/languages/Russian.php` (49 keys)
+- `e107_plugins/navigation/languages/Russian/Russian_global.php` (1 keys)
+- `e107_plugins/newforumposts_main/languages/Russian.php` (31 keys)
+- `e107_plugins/news/languages/Russian.php` (5 keys)
+- `e107_plugins/news/languages/Russian_admin.php` (12 keys)
+- `e107_plugins/news/languages/Russian_global.php` (1 keys)
+- `e107_plugins/newsfeed/languages/Russian_admin.php` (13 keys)
+- `e107_plugins/newsfeed/languages/Russian_frontpage.php` (2 keys)
+- `e107_plugins/newsfeed/languages/Russian_global.php` (2 keys)
+- `e107_plugins/newsfeed/languages/Russian_newsfeed.php` (7 keys)
+- `e107_plugins/newsletter/languages/Russian.php` (13 keys)
+- `e107_plugins/newsletter/languages/Russian_admin.php` (38 keys)
+- `e107_plugins/newsletter/languages/Russian_global.php` (2 keys)
+- `e107_plugins/online/languages/Russian.php` (23 keys)
+- `e107_plugins/page/languages/Russian/Russian_global.php` (2 keys)
+- `e107_plugins/pm/languages/Russian.php` (85 keys)
+- `e107_plugins/pm/languages/Russian_admin.php` (76 keys)
+- `e107_plugins/pm/languages/Russian_global.php` (17 keys)
+- `e107_plugins/pm/languages/Russian_log.php` (12 keys)
+- `e107_plugins/pm/languages/Russian_mailer.php` (7 keys)
+- `e107_plugins/poll/languages/Russian.php` (18 keys)
+- `e107_plugins/poll/languages/Russian_admin_poll.php` (3 keys)
+- `e107_plugins/poll/languages/Russian_global.php` (2 keys)
+- `e107_plugins/rss_menu/languages/Russian_admin_rss_menu.php` (57 keys)
+- `e107_plugins/rss_menu/languages/Russian_global.php` (4 keys)
+- `e107_plugins/signin/languages/Russian/Russian_front.php` (11 keys)
+- `e107_plugins/siteinfo/languages/Russian.php` (11 keys)
+- `e107_plugins/social/languages/Russian/Russian_admin.php` (53 keys)
+- `e107_plugins/social/languages/Russian/Russian_front.php` (14 keys)
+- `e107_plugins/social/languages/Russian/Russian_global.php` (7 keys)
+- `e107_plugins/tagcloud/languages/Russian/Russian_global.php` (2 keys)
+- `e107_plugins/tinymce4/languages/Russian_admin.php` (8 keys)
+- `e107_plugins/user/languages/Russian.php` (12 keys)
+- `e107_plugins/user/languages/Russian_global.php` (2 keys)
+- `e107_themes/_blank/languages/Russian.php` (9 keys)
+- `e107_themes/bootstrap3/languages/Russian_admin.php` (11 keys)
+- `e107_themes/bootstrap5/languages/Russian_admin.php` (9 keys)
+
+Not converted, because they have no active definitions (only comments, like their English counterparts):
+
+- `e107_languages/Russian/admin/lan_credits.php`
+- `e107_plugins/banner/languages/Russian_menu_banner.php`
+- `e107_plugins/featurebox/languages/Russian_front_featurebox.php`
+- `e107_plugins/tagcloud/languages/Russian/Russian_admin.php`
+- `e107_themes/bootstrap5/languages/Russian.php`
+
+Admin help files (`admin/help/*.php`) are code, not definitions, in English and Russian; they were left as they are.
 
 ## Per file: keys added and placeholder fixes
 
 | Russian file | Keys added | Placeholder fixes |
 |---|---|---|
-| `e107_languages/Russian/Russian.php` | 5 | - |
-| `e107_languages/Russian/admin/lan_admin.php` | 5 | `ADLAN_ERR_3`, `LAN_UI_FORM_METHOD_ERROR` |
-| `e107_languages/Russian/admin/lan_administrator.php` | 21 | - |
-| `e107_languages/Russian/admin/lan_banlist.php` | 19 | - |
-| `e107_languages/Russian/admin/lan_cache.php` | 1 | - |
-| `e107_languages/Russian/admin/lan_cpage.php` | 1 | - |
-| `e107_languages/Russian/admin/lan_cron.php` | 40 | `LAN_CRON_64` |
-| `e107_languages/Russian/admin/lan_db.php` | 27 | - |
-| `e107_languages/Russian/admin/lan_e107_update.php` | 1 | - |
-| `e107_languages/Russian/admin/lan_image.php` | 2 | - |
-| `e107_languages/Russian/admin/lan_lancheck.php` | 3 | - |
-| `e107_languages/Russian/admin/lan_language.php` | 1 | - |
-| `e107_languages/Russian/admin/lan_links.php` | 5 | - |
-| `e107_languages/Russian/admin/lan_log_messages.php` | 20 | - |
-| `e107_languages/Russian/admin/lan_mailout.php` | 1 | - |
-| `e107_languages/Russian/admin/lan_menus.php` | 1 | - |
-| `e107_languages/Russian/admin/lan_plugin.php` | 2 | - |
-| `e107_languages/Russian/admin/lan_prefs.php` | 18 | `PRFLAN_61`, `PRFLAN_105`, `PRFLAN_108` |
-| `e107_languages/Russian/admin/lan_theme.php` | 3 | - |
+| `e107_languages/Russian/Russian.php` | 1 | - |
+| `e107_languages/Russian/admin/lan_admin.php` | 14 | - |
+| `e107_languages/Russian/admin/lan_admin_log.php` | 1 | - |
+| `e107_languages/Russian/admin/lan_banlist.php` | 4 | - |
+| `e107_languages/Russian/admin/lan_cpage.php` | 5 | - |
+| `e107_languages/Russian/admin/lan_db.php` | 4 | - |
+| `e107_languages/Russian/admin/lan_db_verify.php` | 8 | - |
+| `e107_languages/Russian/admin/lan_image.php` | 3 | - |
+| `e107_languages/Russian/admin/lan_lancheck.php` | 6 | - |
+| `e107_languages/Russian/admin/lan_log_messages.php` | 5 | - |
+| `e107_languages/Russian/admin/lan_newspost.php` | 2 | - |
+| `e107_languages/Russian/admin/lan_plugin.php` | 3 | - |
+| `e107_languages/Russian/admin/lan_prefs.php` | 21 | - |
+| `e107_languages/Russian/admin/lan_theme.php` | 1 | - |
 | `e107_languages/Russian/admin/lan_upload.php` | 1 | - |
-| `e107_languages/Russian/admin/lan_users.php` | 3 | `USRLAN_155` |
-| `e107_languages/Russian/admin/lan_users_extended.php` | 1 | `EXTLAN_51` |
-| `e107_languages/Russian/lan_form_handler.php` | 2 | - |
-| `e107_languages/Russian/lan_fpw.php` | 1 | - |
-| `e107_languages/Russian/lan_installer.php` | 4 | - |
-| `e107_languages/Russian/lan_library_manager.php` | 1 | - |
-| `e107_languages/Russian/lan_rate.php` | 1 | - |
-| `e107_languages/Russian/lan_search.php` | 1 | - |
+| `e107_languages/Russian/admin/lan_users.php` | 1 | - |
+| `e107_languages/Russian/lan_fpw.php` | 3 | - |
+| `e107_languages/Russian/lan_installer.php` | 3 | - |
+| `e107_languages/Russian/lan_page.php` | 1 | - |
+| `e107_languages/Russian/lan_print.php` | 1 | - |
 | `e107_languages/Russian/lan_signup.php` | 2 | - |
-| `e107_languages/Russian/lan_upload.php` | 4 | - |
-| `e107_languages/Russian/lan_upload_handler.php` | 1 | - |
-| `e107_languages/Russian/lan_user.php` | 25 | - |
-| `e107_languages/Russian/lan_usersettings.php` | 5 | - |
-| `e107_plugins/alt_auth/languages/Russian/admin_alt_auth.php` | 1 | - |
-| `e107_plugins/alt_auth/languages/Russian/admin_ldap_conf.php` | 2 | - |
-| `e107_plugins/alt_auth/languages/Russian/admin_otherdb_conf.php` | 2 | - |
-| `e107_plugins/banner/languages/Russian_admin.php` | 6 | - |
-| `e107_plugins/banner/languages/Russian_front.php` | 3 | - |
-| `e107_plugins/banner/languages/Russian_global.php` | 1 | - |
-| `e107_plugins/chatbox_menu/languages/Russian/Russian_global.php` | 1 | - |
-| `e107_plugins/download/languages/Russian/Russian_admin.php` | 2 | `DOWLAN_HELP_6` |
-| `e107_plugins/download/languages/Russian/Russian_global.php` | 1 | `LAN_DL_NT_03` |
-| `e107_plugins/featurebox/languages/Russian_global.php` | 1 | - |
-| `e107_plugins/forum/languages/Russian/Russian_admin.php` | 3 | - |
-| `e107_plugins/forum/languages/Russian/Russian_front.php` | 3 | - |
-| `e107_plugins/forum/languages/Russian/Russian_global.php` | 1 | - |
-| `e107_plugins/import/languages/Russian_global.php` | 1 | - |
-| `e107_plugins/list_new/languages/Russian.php` | 1 | - |
-| `e107_plugins/list_new/languages/Russian_admin_list_new.php` | 1 | `LIST_ADMIN_13`, `LIST_ADMIN_16` |
+| `e107_languages/Russian/lan_submitnews.php` | 2 | - |
+| `e107_plugins/download/languages/Russian/Russian_admin.php` | 0 | `LAN_DL_SECURITY_NGINX_SECURELINKMD5_EXPRESSION` |
+| `e107_plugins/download/languages/Russian/Russian_front.php` | 1 | - |
+| `e107_plugins/download/languages/Russian/Russian_log.php` | 4 | - |
+| `e107_plugins/faqs/languages/Russian/Russian_admin.php` | 1 | - |
+| `e107_plugins/featurebox/languages/Russian_admin_featurebox.php` | 6 | - |
+| `e107_plugins/gallery/languages/Russian/Russian_admin.php` | 7 | - |
 | `e107_plugins/newsfeed/languages/Russian_admin.php` | 0 | `NFLAN_42` |
-| `e107_plugins/newsletter/languages/Russian_admin.php` | 2 | - |
-| `e107_plugins/pm/languages/Russian.php` | 2 | - |
-| `e107_plugins/pm/languages/Russian_global.php` | 1 | - |
-| `e107_plugins/pm/languages/Russian_log.php` | 2 | - |
-| `e107_plugins/poll/languages/Russian.php` | 1 | - |
-| `e107_plugins/social/languages/Russian/Russian_admin.php` | 1 | `LAN_SOCIAL_ADMIN_45` |
-| `e107_plugins/social/languages/Russian/Russian_global.php` | 1 | - |
+| `e107_plugins/pm/languages/Russian_global.php` | 2 | - |
+| `e107_plugins/rss_menu/languages/Russian_admin_rss_menu.php` | 1 | - |
 
 ## Files added
 
-| Russian file | Active constants | Note |
-|---|---|---|
-| `e107_languages/Russian/admin/lan_credits.php` | 0 | English file has no active constants (commented or empty); mirrored with comments translated |
-| `e107_plugins/banner/languages/Russian_menu_banner.php` | 0 | English file has no active constants (commented or empty); mirrored with comments translated |
-| `e107_plugins/navigation/languages/Russian/Russian_global.php` | 1 | fully translated |
-| `e107_plugins/signin/languages/Russian/Russian_front.php` | 11 | fully translated |
-| `e107_plugins/tagcloud/languages/Russian/Russian_admin.php` | 0 | English file has no active constants (commented or empty); mirrored with comments translated |
-| `e107_themes/_blank/languages/Russian.php` | 9 | fully translated |
-| `e107_themes/bootstrap5/languages/Russian.php` | 0 | English file has no active constants (commented or empty); mirrored with comments translated |
-| `e107_themes/bootstrap5/languages/Russian_admin.php` | 9 | fully translated |
-
-## Obsolete (Russian only, kept)
-
-Obsolete keys: 91 in 21 files.
-
-| Russian file | Obsolete keys |
+| Russian file | Keys |
 |---|---|
-| `e107_languages/Russian/admin/lan_banlist.php` | 15 |
-| `e107_languages/Russian/admin/lan_cpage.php` | 1 |
-| `e107_languages/Russian/admin/lan_cron.php` | 5 |
-| `e107_languages/Russian/admin/lan_fla.php` | 1 |
-| `e107_languages/Russian/admin/lan_message.php` | 13 |
-| `e107_languages/Russian/admin/lan_userclass2.php` | 1 |
-| `e107_languages/Russian/lan_comment.php` | 3 |
-| `e107_languages/Russian/lan_error.php` | 4 |
-| `e107_languages/Russian/lan_search.php` | 1 |
-| `e107_languages/Russian/lan_submitnews.php` | 1 |
-| `e107_languages/Russian/lan_upload.php` | 1 |
-| `e107_languages/Russian/lan_user.php` | 1 |
-| `e107_languages/Russian/lan_usersettings.php` | 29 |
-| `e107_plugins/alt_auth/languages/Russian/admin_e107db_conf.php` | 2 |
-| `e107_plugins/faqs/languages/Russian/Russian_admin.php` | 1 |
-| `e107_plugins/forum/languages/Russian/Russian_menu.php` | 1 |
-| `e107_plugins/login_menu/languages/Russian.php` | 4 |
-| `e107_plugins/newsletter/languages/Russian_admin.php` | 2 |
-| `e107_plugins/pm/languages/Russian_admin.php` | 3 |
-| `e107_plugins/pm/languages/Russian_global.php` | 1 |
-| `e107_plugins/rss_menu/languages/Russian_admin_rss_menu.php` | 1 |
+| `e107_languages/Russian/admin/lan_history.php` | 12 |
+| `e107_languages/Russian/admin/lan_privacy.php` | 83 |
 
-Obsolete files: 21
+## Obsolete files deleted (18)
 
-- `e107_languages/Russian/admin/help/admin.php`
-- `e107_languages/Russian/admin/help/cron.php`
-- `e107_languages/Russian/admin/help/meta.php`
+Define-format files with no English counterpart in upstream `master`. They remain in the `v2.3.14` branch.
+
 - `e107_plugins/clock_menu/languages/Russian.php`
 - `e107_plugins/clock_menu/languages/Russian_front.php`
 - `e107_plugins/clock_menu/languages/admin/Russian.php`
@@ -369,25 +477,55 @@ Obsolete files: 21
 - `e107_themes/landingzero/languages/Russian.php`
 - `e107_themes/landingzero/languages/Russian_admin.php`
 
-## Placeholder fixes beyond token-only edits
+Kept (no English counterpart, but not define-format: admin help code):
 
-- `lan_admin.php` `LAN_UI_FORM_METHOD_ERROR`: English uses `[x]` twice; the Russian clause "Имя поля [x] недопустимо." was added to carry the second `[x]`.
-- `lan_cron.php` `LAN_CRON_64`: the English sentence with `[b]cron.php[/b]` and its `[br]` (Setup tab) was missing; it was translated and inserted.
-- `newsfeed/Russian_admin.php` `NFLAN_42`: the `[h=4]Tip[/h]` heading was missing; `[h=4]Совет[/h]` inserted before the tip text.
-- `list_new/Russian_admin_list_new.php` `LIST_ADMIN_13`, `LIST_ADMIN_16`: broken concatenation `». ИМЯ_САЙТА.'` replaced with `{SITENAME}`.
-- `social/Russian_admin.php` `LAN_SOCIAL_ADMIN_45`: a pasted copy of `LAN_SOCIAL_ADMIN_46` (with its extra `[b]` markers) was removed from the end of the value; `LAN_SOCIAL_ADMIN_46` itself is unchanged.
-- `download/Russian_global.php` `LAN_DL_NT_03`: Cyrillic `[х]` replaced with Latin `[x]`.
-- `download/Russian_admin.php` `DOWLAN_HELP_6`: `<p>` tags removed (English has none); Russian text kept.
+- `e107_languages/Russian/admin/help/admin.php`
+- `e107_languages/Russian/admin/help/cron.php`
+- `e107_languages/Russian/admin/help/meta.php`
+
+## Obsolete keys kept (114)
+
+| Russian file | Obsolete keys |
+|---|---|
+| `e107_languages/Russian/admin/lan_banlist.php` | 15 |
+| `e107_languages/Russian/admin/lan_cpage.php` | 1 |
+| `e107_languages/Russian/admin/lan_cron.php` | 5 |
+| `e107_languages/Russian/admin/lan_fla.php` | 1 |
+| `e107_languages/Russian/admin/lan_message.php` | 13 |
+| `e107_languages/Russian/admin/lan_upload.php` | 1 |
+| `e107_languages/Russian/admin/lan_userclass2.php` | 1 |
+| `e107_languages/Russian/lan_comment.php` | 3 |
+| `e107_languages/Russian/lan_error.php` | 4 |
+| `e107_languages/Russian/lan_print.php` | 1 |
+| `e107_languages/Russian/lan_search.php` | 1 |
+| `e107_languages/Russian/lan_submitnews.php` | 1 |
+| `e107_languages/Russian/lan_upload.php` | 1 |
+| `e107_languages/Russian/lan_user.php` | 1 |
+| `e107_languages/Russian/lan_usersettings.php` | 29 |
+| `e107_plugins/alt_auth/languages/Russian/admin_e107db_conf.php` | 2 |
+| `e107_plugins/faqs/languages/Russian/Russian_admin.php` | 2 |
+| `e107_plugins/forum/languages/Russian/Russian_menu.php` | 1 |
+| `e107_plugins/login_menu/languages/Russian.php` | 4 |
+| `e107_plugins/newsletter/languages/Russian_admin.php` | 2 |
+| `e107_plugins/pm/languages/Russian_admin.php` | 21 |
+| `e107_plugins/pm/languages/Russian_global.php` | 1 |
+| `e107_plugins/poll/languages/Russian_admin_poll.php` | 2 |
+| `e107_plugins/rss_menu/languages/Russian_admin_rss_menu.php` | 1 |
+
+## Notes on the conversion
+
+- Values that were PHP expressions in the define files (a constant concatenated into the text) were kept as the same expression, so they give the same value at runtime: `EPL_ADLAN_39`, `EPL_ADLAN_44` (lan_plugin), `TPVLAN_1`, `TPVLAN_15` (lan_theme), `LANINS_019` (lan_installer), `SHOW_COPY_HELP`, `SHOW_CONVERSION_HELP` (alt_auth, `TRUE`), `LAN_DL_SECURITY_DESCRIPTION`, `LAN_DL_SECURITY_LINK_EXPIRY_HELP` (download), `FORLAN_139` (forum), `NFLAN_42` (newsfeed), `COUNTER_L8` (siteinfo).
+- `lan_email.php` and `lan_print.php` defined `PAGE_NAME` inside `if (!defined("PAGE_NAME"))`; it is now a plain array key with the same value.
 
 ## Open items
 
-- `e107_plugins/linkwords/languages/Russian_admin.php` `LAN_LW_HELP_02`: NOT fixed. The Russian value is a translation of a different, older help text (with `<br>`, `<b>`, `<u>`, broken `[я] [/ i]`). Removing the tokens alone would leave unreadable text; fixing it means replacing the whole translation, which the task rules do not allow. Needs a decision.
+- Upstream English writes some constants as literal text (`".e_PLUGIN."`, `".e_THEME."`, `".MIN_PHP_VERSION."`, `".e_ADMIN."`); the Russian values keep the working constant. The placeholder check therefore still reports `EPL_ADLAN_39`, `EPL_ADLAN_44`, `TPVLAN_15`, `LANINS_019`, `NFLAN_42`. Not changed.
+- `e107_plugins/linkwords/languages/Russian_admin.php` `LAN_LW_HELP_01`: upstream replaced the short sentence with a long HTML help text. Matching the tags needs a new translation of the whole value, which the task rules do not allow. Not changed.
 
 ## Checks
 
-- `php -l`: passed for every changed and added PHP file.
-- Isolated include of each Russian file: every constant of the matching English v2.3.14 file is defined (196 PHP files checked; `admin/help/menus.php` exits early in both English and Russian because it is executable code, not definitions).
-- Placeholder check after changes: 1 remaining mismatch (`LAN_LW_HELP_02`, see Open items).
-- No existing Russian translation changed except the placeholder fixes listed above. No obsolete key or file deleted.
-- `Russian.xml`: `compatibility="2.3.14"`, `date="2026-12-10"`. `README.md`: version 2.3.14 and date updated in both parts (each part keeps its existing date format).
-
+- `php -l`: passed for all 198 Russian PHP files mapped to upstream.
+- Load check: every array-format Russian file returns an array that contains every key of its English `master` file; no file defines constants any more.
+- No BOM in any file.
+- Placeholder check: remaining mismatches only the 6 listed under Open items.
+- `Russian.xml`: `compatibility="2.4.0"` (as `Slovak.xml`), `date="2026-12-10"`.

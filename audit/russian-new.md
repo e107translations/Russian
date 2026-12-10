@@ -1,6 +1,6 @@
 # Russian language pack — keys added or changed
 
-Generated (UTC): 2026-12-10 11:41  
+Generated (UTC): 2026-12-10 13:14  
 Reference: e107inc/e107 master `8e098c9c378225c8e0d1685e8f28fe4a89684258`
 
 Line breaks inside values are shown as `\n`; `<` is escaped as `\<` so HTML tags stay visible.
@@ -61,7 +61,7 @@ RU: Остановить эмуляцию
 
 ### lan_admin.php · ADLAN_PRIVACY_TIER_DARK_NO_CONTACT · added
 EN: This site's privacy tier is Dark, so e107 does not contact e107.org or the e107 project's download sites. The tier is set in Admin -> Settings -> Privacy.  
-RU: Уровень конфиденциальности этого сайта — «Закрытый», поэтому e107 не обращается к e107.org и к сайтам загрузок проекта e107. Уровень задается в разделе Админпанель -> Настройки -> Конфиденциальность.
+RU: Уровень конфиденциальности этого сайта — «Без соединения с e107.org», поэтому e107 не обращается к e107.org и к сайтам загрузок проекта e107. Уровень задается в разделе Админпанель -> Настройки -> Конфиденциальность.
 
 ### lan_admin.php · ADLAN_PRIVACY_PAGE · added
 EN: Privacy  
@@ -416,7 +416,7 @@ RU: Уровень конфиденциальности определяет з�
 
 ### lan_privacy.php · LAN_PRIVACY_TIER_FUNCTIONAL · new file
 EN: Functional  
-RU: Функциональный
+RU: Соединения с e107.org разрешены
 
 ### lan_privacy.php · LAN_PRIVACY_TIER_FUNCTIONAL_HELP · new file
 EN: e107 contacts e107.org and the e107 project's download sites when an administrator asks for something that needs them, and automatically for whatever is switched on below. Saving this tier in place of another sends one core update check to e107.org, to test the connection.  
@@ -424,7 +424,7 @@ RU: e107 обращается к e107.org и к сайтам загрузок п
 
 ### lan_privacy.php · LAN_PRIVACY_TIER_DARK · new file
 EN: Dark  
-RU: Закрытый
+RU: Без соединения с e107.org
 
 ### lan_privacy.php · LAN_PRIVACY_TIER_DARK_HELP · new file
 EN: e107 never contacts e107.org or the e107 project's download sites, whatever is switched on below and whatever an administrator asks for. Whatever needs them stops working, such as update checks and finding plugins, themes and language packs.  
@@ -444,7 +444,7 @@ RU: Разрешено
 
 ### lan_privacy.php · LAN_PRIVACY_STATE_DARK · new file
 EN: Off: Dark tier  
-RU: Выкл.: уровень «Закрытый»
+RU: Выкл.: уровень «Без соединения с e107.org»
 
 ### lan_privacy.php · LAN_PRIVACY_STATE_SWITCHED_OFF · new file
 EN: Automatic: off  
@@ -922,6 +922,13 @@ RU: Порядок категорий ASC
 ### Russian_admin.php · LAN_GALLERY_ADMIN_78 · added
 EN: Category Order DESC  
 RU: Порядок категорий DESC
+
+
+## e107_plugins/linkwords/languages/Russian_admin.php
+
+### Russian_admin.php · LAN_LW_HELP_01 · placeholder fix
+EN: \<b>Areas to enable\</b>\<br />\n\n  many areas of text have an associated "context", and linkwords will only be displayed in areas matching that context.\<br />\<br />\n\n  \<b>Linkwords Disable\</b>\<br />\n\n  Linkwords may be disabled on specific pages, or pages matching a pattern. Enter these here (same syntax as for menus), one pattern per line. \n\n  If the pattern ends in "!", this corresponds to "end of query", and is usually an exact match. Otherwise any URL containing the specified string will match.\<br />\n\n  Note that linkwords are \<i>never\</i> displayed on admin pages.\<br />\<br />\n\n  \<b>Enable Ajax Functionality\</b>\<br />\n\n  The tooltips can use Ajax to get information for display. This usually requires some custom coding.\<br />\<br />\n\n  \<b>Suppress link on current page\</b>\<br />\n\n  Usually its pointless for the user to be able to click a link if they"re already on the page. Tick this box to remove the option,\<br />  
+RU: \<b>Области применения\</b>\<br />\n\n  многие области текста имеют связанный «контекст», и линкворды будут отображаться только в областях, соответствующих этому контексту.\<br />\<br />\n\n  \<b>Отключение линквордов\</b>\<br />\n\n  Линкворды можно отключить на определенных страницах или на страницах, соответствующих шаблону. Укажите их здесь (тот же синтаксис, что и для меню), по одному шаблону в строке. \n\n  Если шаблон заканчивается на «!», это означает «конец запроса» и обычно соответствует точному совпадению. В противном случае совпадет любой URL, содержащий указанную строку.\<br />\n\n  Обратите внимание, что линкворды \<i>никогда\</i> не отображаются на страницах админпанели.\<br />\<br />\n\n  \<b>Включить функции Ajax\</b>\<br />\n\n  Подсказки могут использовать Ajax для получения отображаемой информации. Обычно для этого требуется дополнительное программирование.\<br />\<br />\n\n  \<b>Не показывать ссылку на текущей странице\</b>\<br />\n\n  Обычно нет смысла давать пользователю возможность нажать на ссылку, если он уже находится на этой странице. Отметьте этот флажок, чтобы убрать такую возможность,\<br />
 
 
 ## e107_plugins/newsfeed/languages/Russian_admin.php

@@ -1,13 +1,13 @@
 # Russian language pack — master (e107 2.4)
 
-Date and time (UTC): 2026-12-10 11:41
+Date and time (UTC): 2026-12-10 13:14
 
 ## SHAs
 
 | Item | SHA |
 |---|---|
 | master before | `d2237584b6f825bd41a4827a75f974df5b932cc4` |
-| master pack head (before audit commit) | `ed6703c4b5927372dec0923b9232fb2efaa2e4f6` |
+| master pack head (before audit commit) | `048077973aa37f7f5979597ee660041bc4e22801` |
 | e107inc/e107 master | `8e098c9c378225c8e0d1685e8f28fe4a89684258` |
 | e107translations/Slovak master | `5e7cb92f3fbb343352d6b9801b5e9e4587ab4c55` |
 | e107sk/Czech master | `2d786957d1a1b52c4476fb3fdf0b67ad909580ed` |
@@ -18,8 +18,8 @@ Date and time (UTC): 2026-12-10 11:41
 - Files converted to the array format: 163
 - Files added: 2 (95 keys)
 - Keys added to existing files: 114
-- Placeholder fixes: 2
-- Obsolete define-format files deleted: 18
+- Placeholder fixes: 3
+- Obsolete files deleted: 21 (18 define-format, 3 admin help)
 - Obsolete keys kept: 114 in 24 files
 
 ## Format
@@ -443,6 +443,7 @@ Admin help files (`admin/help/*.php`) are code, not definitions, in English and 
 | `e107_plugins/faqs/languages/Russian/Russian_admin.php` | 1 | - |
 | `e107_plugins/featurebox/languages/Russian_admin_featurebox.php` | 6 | - |
 | `e107_plugins/gallery/languages/Russian/Russian_admin.php` | 7 | - |
+| `e107_plugins/linkwords/languages/Russian_admin.php` | 0 | `LAN_LW_HELP_01` |
 | `e107_plugins/newsfeed/languages/Russian_admin.php` | 0 | `NFLAN_42` |
 | `e107_plugins/pm/languages/Russian_global.php` | 2 | - |
 | `e107_plugins/rss_menu/languages/Russian_admin_rss_menu.php` | 1 | - |
@@ -477,7 +478,7 @@ Define-format files with no English counterpart in upstream `master`. They remai
 - `e107_themes/landingzero/languages/Russian.php`
 - `e107_themes/landingzero/languages/Russian_admin.php`
 
-Kept (no English counterpart, but not define-format: admin help code):
+Also deleted: admin help files with no English counterpart (code, not definitions):
 
 - `e107_languages/Russian/admin/help/admin.php`
 - `e107_languages/Russian/admin/help/cron.php`
@@ -517,15 +518,16 @@ Kept (no English counterpart, but not define-format: admin help code):
 - Values that were PHP expressions in the define files (a constant concatenated into the text) were kept as the same expression, so they give the same value at runtime: `EPL_ADLAN_39`, `EPL_ADLAN_44` (lan_plugin), `TPVLAN_1`, `TPVLAN_15` (lan_theme), `LANINS_019` (lan_installer), `SHOW_COPY_HELP`, `SHOW_CONVERSION_HELP` (alt_auth, `TRUE`), `LAN_DL_SECURITY_DESCRIPTION`, `LAN_DL_SECURITY_LINK_EXPIRY_HELP` (download), `FORLAN_139` (forum), `NFLAN_42` (newsfeed), `COUNTER_L8` (siteinfo).
 - `lan_email.php` and `lan_print.php` defined `PAGE_NAME` inside `if (!defined("PAGE_NAME"))`; it is now a plain array key with the same value.
 
-## Open items
+## Decisions
 
-- Upstream English writes some constants as literal text (`".e_PLUGIN."`, `".e_THEME."`, `".MIN_PHP_VERSION."`, `".e_ADMIN."`); the Russian values keep the working constant. The placeholder check therefore still reports `EPL_ADLAN_39`, `EPL_ADLAN_44`, `TPVLAN_15`, `LANINS_019`, `NFLAN_42`. Not changed.
-- `e107_plugins/linkwords/languages/Russian_admin.php` `LAN_LW_HELP_01`: upstream replaced the short sentence with a long HTML help text. Matching the tags needs a new translation of the whole value, which the task rules do not allow. Not changed.
+- Upstream English writes some constants as literal text (`".e_PLUGIN."`, `".e_THEME."`, `".MIN_PHP_VERSION."`, `".e_ADMIN."`); the Russian values keep the working constant. The placeholder check therefore still reports `EPL_ADLAN_39`, `EPL_ADLAN_44`, `TPVLAN_15`, `LANINS_019`, `NFLAN_42`. Kept on purpose: the working constants are correct.
+- `e107_plugins/linkwords/languages/Russian_admin.php` `LAN_LW_HELP_01`: upstream replaced the short sentence with a long HTML help text; the whole value was translated anew with the same HTML tags (approved for this key).
+- Privacy tiers follow the Slovak pack: Functional = «Соединения с e107.org разрешены», Dark = «Без соединения с e107.org»; also used in `LAN_PRIVACY_STATE_DARK` and `ADLAN_PRIVACY_TIER_DARK_NO_CONTACT`.
 
 ## Checks
 
 - `php -l`: passed for all 198 Russian PHP files mapped to upstream.
 - Load check: every array-format Russian file returns an array that contains every key of its English `master` file; no file defines constants any more.
 - No BOM in any file.
-- Placeholder check: remaining mismatches only the 6 listed under Open items.
+- Placeholder check: remaining mismatches only the 5 upstream literal-constant cases listed under Decisions.
 - `Russian.xml`: `compatibility="2.4.0"` (as `Slovak.xml`), `date="2026-12-10"`.

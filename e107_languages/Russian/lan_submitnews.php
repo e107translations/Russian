@@ -32,4 +32,6 @@ return [
     'SUBNEWSLAN_11' => "Мета описание",
     'SUBNEWSLAN_12' => "Используется Facebook и пр.",
     'SUBNEWSLAN_13' => "URL Ссылки на медиа-файлы",
+    'SUBNEWSLAN_ATTACH_MIN_DIMENSIONS' => "Минимальные размеры: [x]px × [y]px",
+    'SUBNEWSLAN_ATTACH_TOO_SMALL' => "Одно из Ваших изображений меньше [x]px × [y]px. Исправьте вложение и отправьте форму снова.",
 ];

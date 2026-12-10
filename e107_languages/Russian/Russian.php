@@ -79,6 +79,7 @@ return [
     'LAN_BACK' => "Вернуться",
     'LAN_NAME' => "Название",
     'LAN_DESCRIPTION' => "Описание",
+    'LAN_META_DESCRIPTION' => "Meta Description",
     'LAN_CANCEL' => "Отмена",
     'LAN_DATE' => "Дата",
     'LAN_DATE_POSTED' => "Дата публикации",

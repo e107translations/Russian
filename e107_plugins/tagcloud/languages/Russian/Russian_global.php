@@ -10,5 +10,9 @@
 +---------------------------------------------------------------+
 */
 
-define("LAN_PLUGIN_TAGCLOUD_DESCRIPTION", "Меню «Облако тегов» для вашего веб-сайта.");
-define("LAN_PLUGIN_TAGCLOUD_NAME", "Облако тегов");
+
+
+return [
+    'LAN_PLUGIN_TAGCLOUD_DESCRIPTION' => "Меню «Облако тегов» для вашего веб-сайта.",
+    'LAN_PLUGIN_TAGCLOUD_NAME' => "Облако тегов",
+];

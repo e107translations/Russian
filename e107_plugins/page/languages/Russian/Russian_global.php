@@ -10,5 +10,9 @@
 +---------------------------------------------------------------+
 */
 
-define("LAN_PLUGIN_PAGE_BOCHAP", "Поиск в Книге/Главе");
-define("LAN_PLUGIN_PAGE_NAME", "Страницы");
+
+
+return [
+    'LAN_PLUGIN_PAGE_BOCHAP' => "Поиск в Книге/Главе",
+    'LAN_PLUGIN_PAGE_NAME' => "Страницы",
+];

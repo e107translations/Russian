@@ -10,8 +10,12 @@
 +---------------------------------------------------------------+
 */
 
-define("LAN_DOCS", "Помощь");
-define("LAN_DOCS_SECTIONS", "Разделы");
-define("LAN_DOCS_GOTOP", "Перейти к началу");
-define("LAN_DOCS_ANSWER", "Ответ");
-define("LAN_DOCS_QUESTION", "Вопрос");
+
+
+return [
+    'LAN_DOCS' => "Помощь",
+    'LAN_DOCS_SECTIONS' => "Разделы",
+    'LAN_DOCS_GOTOP' => "Перейти к началу",
+    'LAN_DOCS_ANSWER' => "Ответ",
+    'LAN_DOCS_QUESTION' => "Вопрос",
+];

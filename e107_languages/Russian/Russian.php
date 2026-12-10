@@ -8,134 +8,141 @@
 |        $Author: net1313 $ 
 +---------------------------------------------------------------+
 */
+
 setlocale(LC_ALL,  'ru_RU.UTF-8', 'ru_RU.utf8', 'ru');
-define("CORE_LC", "ru");
-define("CORE_LC2", "Ru");
-define("CORE_LAN1", "Ошибка: тема отсутствует.\\n\\nЗамените используемую тему в настройках Админцентра, или загрузите недостающие файлы текущей темы.");
-define("CORE_LAN4", "Пожалуйста, удалите файл install.php из основного каталога");
-define("CORE_LAN5", "если вы этого не сделаете, то подвергнете свой сайт потенциальному риску безопасности.");
-define("CORE_LAN6", "На сайте включена защита от флуда. В случaе продолжения зaпросов к стрaницам вы будете внесены в список запрещенных пользователей.");
-define("CORE_LAN7", "Производится попытка восстановить настройки ядра из резервной копии.");
-define("CORE_LAN8", "Ошибка настроек ядра");
-define("CORE_LAN9", "Ядро не может быть восстановлено из резервного архива. Выполнение прервано.");
-define("CORE_LAN10", "Обнаружен повреждённый файл cookie - выполнен выход из системы.");
-define("CORE_LAN11", "Отдача:");
-define("CORE_LAN12", "сек., (");
-define("CORE_LAN13", " % заняли запросы)");
-define("CORE_LAN14", "%2.3f cpu в сек (%2.2f%% нагрузка, %2.3f при запуске). Генерация страницы:");
-define("CORE_LAN15", " Запросов к БД:");
-define("CORE_LAN16", "Потребление памяти:");
-define("CORE_LAN17", "[ изображение отключено ]");
-define("CORE_LAN18", "Изображение:");
-define("CORE_LAN_B", "Б");
-define("CORE_LAN_KB", "КБ");
-define("CORE_LAN_MB", "МБ");
-define("CORE_LAN_GB", "ГБ");
-define("CORE_LAN_TB", "ТБ");
-define("EMESSLAN_TITLE_INFO", "Сообщение системы");
-define("EMESSLAN_TITLE_ERROR", "Ошибка");
-define("EMESSLAN_TITLE_SUCCESS", "Успешно");
-define("EMESSLAN_TITLE_WARNING", "Предупреждение");
-define("EMESSLAN_TITLE_DEBUG", "Отладка системы");
-define("LAN_NO_PERMISSIONS", "У вас недостаточно прав для просмотра страницы");
-define("LAN_EDIT", "Редактировать");
-define("LAN_DELETE", "Удалить");
-define("LAN_DEFAULT", "По умолчанию");
-define("LAN_MORE", "Подробнее...");
-define("LAN_LESS", "..Меньше");
-define("LAN_READ_MORE", "Подробнее...");
-define("LAN_GOPAGE", "Перейти на страницу");
-define("LAN_GOTOPAGEX", "Перейти на страницу [x]");
-define("LAN_GO", "Применить");
-define("LAN_SUBMIT", "Отправить");
-define("LAN_NONE", "Нет");
-define("LAN_WARNING", "Предупреждение!");
-define("LAN_ERROR", "Ошибка");
-define("LAN_ANONYMOUS", "Аноним");
-define("LAN_EMAIL_SUBS", "-email-");
-define("LAN_ACTIVE", "Активен");
-define("LAN_YES", "Да");
-define("LAN_NO", "Нет");
-define("LAN_OK", "ОК");
-define("LAN_ACTIONS", "Действия");
-define("LAN_THANK_YOU", "Спасибо");
-define("LAN_CONTINUE", "Продолжить");
-define("LAN_ENTER", "Введите");
-define("LAN_ENTER_CODE", "Введите код");
-define("LAN_INVALID_CODE", "Введен неправильный код");
-define("LAN_SEARCH", "Поиск");
-define("LAN_VIEW", "Вид");
-define("LAN_CLICK_TO_VIEW", "Просмотреть");
-define("LAN_SORT", "Сортировка");
-define("LAN_ORDER_BY", "Сортировать");
-define("LAN_ASCENDING", "По возрастанию");
-define("LAN_DESCENDING", "По убыванию");
-define("LAN_SHARE", "Поделиться");
-define("LAN_BACK", "Вернуться");
-define("LAN_NAME", "Название");
-define("LAN_DESCRIPTION", "Описание");
-define("LAN_CANCEL", "Отмена");
-define("LAN_DATE", "Дата");
-define("LAN_DATE_POSTED", "Дата публикации");
-define("LAN_POSTED_BY", "Опубликовал");
-define("LAN_JSCONFIRM", "Вы уверены?");
-define("LAN_IP", "IP");
-define("LAN_IP_ADDRESS", "IP-адрес");
-define("LAN_AUTHOR", "Автор");
-define("LAN_CATEGORY", "Категория");
-define("LAN_CATEGORIES", "Категории");
-define("LAN_GUEST", "Гость");
-define("LAN_NEXT", "Следующая");
-define("LAN_PREVIOUS", "Предыдущий");
-define("LAN_LOGIN", "Логин");
-define("LAN_LOGOUT", "Выход");
-define("LAN_LOGOUT_CONFIRM_QUESTION", "Вы действительно хотите выйти?");
-define("LAN_LOGOUT_REFUSED_TOKEN_MISSING", "Вы не вышли из системы, так как эта ссылка не содержала токен безопасности. Используйте ссылку выхода в меню этого сайта, а не закладку или ссылку на другом сайте.");
-define("LAN_VERIFY", "Проверить");
-define("LAN_SETTINGS", "Параметры");
-define("LAN_PASSWORD", "Пароль");
-define("LAN_INCORRECT_PASSWORD", "Ошибочный пароль");
-define("LAN_TYPE", "Тип данных");
-define("LAN_SCREENSHOT", "Скриншот");
-define("LAN_FILE", "Файл");
-define("LAN_YOUTUBE_VIDEO", "Видео YouTube");
-define("LAN_YOUTUBE_PLAYLIST", "Плейлист YouTube");
-define("LAN_SANITISED", "Очищено");
-define("LAN_FILETYPES", "Типы файлов");
-define("LAN_FILE_NOT_FOUND", "Файл не найден");
-define("LAN_FILES", "Файла(ов)");
-define("LAN_SIZE", "Объем");
-define("LAN_VERSION", "Версия");
-define("LAN_DOWNLOAD", "Скачать");
-define("LAN_DOWNLOAD_NO_PERMISSION", "Файл не найден, или недостаточно прав на его загрузку!");
-define("LAN_WEBSITE", "Сайт");
-define("LAN_COMMENTS", "Комментарии");
-define("LAN_LOCATION", "Местоположение");
-define("LAN_NO_RECORDS_FOUND", "Записи не найдены");
-define("LAN_RATING", "Рейтинг");
-define("LAN_IMAGE", "Изображение");
-define("LAN_ABOUT", "Информация");
-define("LAN_TITLE", "Заголовок");
-define("LAN_MESSAGE", "Сообщение");
-define("LAN_USER", "Пользователь");
-define("LAN_EMAIL", "Адрес эл. почты");
-define("LAN_WROTE", "цитата от:");
-define("LAN_RE_ORDER", "Изменить порядок");
-define("LAN_RELATED", "Похожие темы");
-define("LAN_CLOSE", "Закрыть");
-define("LAN_EXPAND", "Развернуть");
-define("LAN_LIST", "Список");
-define("LAN_DATESTAMP", "Дата");
-define("LAN_SUBJECT", "Тема");
-define("LAN_ENTER_USRNAME_EMAIL", "Введите ваш логин или email");
-define("LAN_PWD_REQUIRED", "Требуется пароль");
-define("LAN_SHOW", "Показать");
-define("LAN_GENERATE", "Применить");
-define("LAN_SUMMARY", "Краткое описание");
-define("LAN_REQUIRED_BLANK", "Заполнены не все обязательные поля");
-define("LAN_PLEASEWAIT", "Подождите пожалуйста");
-define("LAN_CHOOSE_FILE", "Выберите файл");
-define("LAN_REQUIRED", "Обязательно");
-define("LAN_UNSUBSCRIBE_SIGN_IN", "Эта ссылка для отказа от подписки больше недействительна. Войдите, чтобы управлять подписками в [Ваших настройках].");
-define("LAN_LINK_SCRIPT_SCHEME_REFUSED", "Только участники класса, которому разрешено публиковать &lt;script&gt; и подобные теги, могут сохранять адрес, начинающийся с javascript:, vbscript: или data:.");
-define("LAN_DEVELOPERMODE_CHECK", "[b] Режим разработчика включен. Используйте этот режим только при разработке! [/b] [br] Отключите режим разработчика при использовании веб-сайта в реальном времени. Когда включен режим разработчика, конфиденциальная информация может быть показана публично!");
+
+
+
+return [
+    'CORE_LC' => "ru",
+    'CORE_LC2' => "Ru",
+    'CORE_LAN1' => "Ошибка: тема отсутствует.\\n\\nЗамените используемую тему в настройках Админцентра, или загрузите недостающие файлы текущей темы.",
+    'CORE_LAN4' => "Пожалуйста, удалите файл install.php из основного каталога",
+    'CORE_LAN5' => "если вы этого не сделаете, то подвергнете свой сайт потенциальному риску безопасности.",
+    'CORE_LAN6' => "На сайте включена защита от флуда. В случaе продолжения зaпросов к стрaницам вы будете внесены в список запрещенных пользователей.",
+    'CORE_LAN7' => "Производится попытка восстановить настройки ядра из резервной копии.",
+    'CORE_LAN8' => "Ошибка настроек ядра",
+    'CORE_LAN9' => "Ядро не может быть восстановлено из резервного архива. Выполнение прервано.",
+    'CORE_LAN10' => "Обнаружен повреждённый файл cookie - выполнен выход из системы.",
+    'CORE_LAN11' => "Отдача:",
+    'CORE_LAN12' => "сек., (",
+    'CORE_LAN13' => " % заняли запросы)",
+    'CORE_LAN14' => "%2.3f cpu в сек (%2.2f%% нагрузка, %2.3f при запуске). Генерация страницы:",
+    'CORE_LAN15' => " Запросов к БД:",
+    'CORE_LAN16' => "Потребление памяти:",
+    'CORE_LAN17' => "[ изображение отключено ]",
+    'CORE_LAN18' => "Изображение:",
+    'CORE_LAN_B' => "Б",
+    'CORE_LAN_KB' => "КБ",
+    'CORE_LAN_MB' => "МБ",
+    'CORE_LAN_GB' => "ГБ",
+    'CORE_LAN_TB' => "ТБ",
+    'EMESSLAN_TITLE_INFO' => "Сообщение системы",
+    'EMESSLAN_TITLE_ERROR' => "Ошибка",
+    'EMESSLAN_TITLE_SUCCESS' => "Успешно",
+    'EMESSLAN_TITLE_WARNING' => "Предупреждение",
+    'EMESSLAN_TITLE_DEBUG' => "Отладка системы",
+    'LAN_NO_PERMISSIONS' => "У вас недостаточно прав для просмотра страницы",
+    'LAN_EDIT' => "Редактировать",
+    'LAN_DELETE' => "Удалить",
+    'LAN_DEFAULT' => "По умолчанию",
+    'LAN_MORE' => "Подробнее...",
+    'LAN_LESS' => "..Меньше",
+    'LAN_READ_MORE' => "Подробнее...",
+    'LAN_GOPAGE' => "Перейти на страницу",
+    'LAN_GOTOPAGEX' => "Перейти на страницу [x]",
+    'LAN_GO' => "Применить",
+    'LAN_SUBMIT' => "Отправить",
+    'LAN_NONE' => "Нет",
+    'LAN_WARNING' => "Предупреждение!",
+    'LAN_ERROR' => "Ошибка",
+    'LAN_ANONYMOUS' => "Аноним",
+    'LAN_EMAIL_SUBS' => "-email-",
+    'LAN_ACTIVE' => "Активен",
+    'LAN_YES' => "Да",
+    'LAN_NO' => "Нет",
+    'LAN_OK' => "ОК",
+    'LAN_ACTIONS' => "Действия",
+    'LAN_THANK_YOU' => "Спасибо",
+    'LAN_CONTINUE' => "Продолжить",
+    'LAN_ENTER' => "Введите",
+    'LAN_ENTER_CODE' => "Введите код",
+    'LAN_INVALID_CODE' => "Введен неправильный код",
+    'LAN_SEARCH' => "Поиск",
+    'LAN_VIEW' => "Вид",
+    'LAN_CLICK_TO_VIEW' => "Просмотреть",
+    'LAN_SORT' => "Сортировка",
+    'LAN_ORDER_BY' => "Сортировать",
+    'LAN_ASCENDING' => "По возрастанию",
+    'LAN_DESCENDING' => "По убыванию",
+    'LAN_SHARE' => "Поделиться",
+    'LAN_BACK' => "Вернуться",
+    'LAN_NAME' => "Название",
+    'LAN_DESCRIPTION' => "Описание",
+    'LAN_META_DESCRIPTION' => "Meta Description",
+    'LAN_CANCEL' => "Отмена",
+    'LAN_DATE' => "Дата",
+    'LAN_DATE_POSTED' => "Дата публикации",
+    'LAN_POSTED_BY' => "Опубликовал",
+    'LAN_JSCONFIRM' => "Вы уверены?",
+    'LAN_IP' => "IP",
+    'LAN_IP_ADDRESS' => "IP-адрес",
+    'LAN_AUTHOR' => "Автор",
+    'LAN_CATEGORY' => "Категория",
+    'LAN_CATEGORIES' => "Категории",
+    'LAN_GUEST' => "Гость",
+    'LAN_NEXT' => "Следующая",
+    'LAN_PREVIOUS' => "Предыдущий",
+    'LAN_LOGIN' => "Логин",
+    'LAN_LOGOUT' => "Выход",
+    'LAN_LOGOUT_CONFIRM_QUESTION' => "Вы действительно хотите выйти?",
+    'LAN_LOGOUT_REFUSED_TOKEN_MISSING' => "Вы не вышли из системы, так как эта ссылка не содержала токен безопасности. Используйте ссылку выхода в меню этого сайта, а не закладку или ссылку на другом сайте.",
+    'LAN_VERIFY' => "Проверить",
+    'LAN_SETTINGS' => "Параметры",
+    'LAN_PASSWORD' => "Пароль",
+    'LAN_INCORRECT_PASSWORD' => "Ошибочный пароль",
+    'LAN_TYPE' => "Тип данных",
+    'LAN_SCREENSHOT' => "Скриншот",
+    'LAN_FILE' => "Файл",
+    'LAN_YOUTUBE_VIDEO' => "Видео YouTube",
+    'LAN_YOUTUBE_PLAYLIST' => "Плейлист YouTube",
+    'LAN_SANITISED' => "Очищено",
+    'LAN_FILETYPES' => "Типы файлов",
+    'LAN_FILE_NOT_FOUND' => "Файл не найден",
+    'LAN_FILES' => "Файла(ов)",
+    'LAN_SIZE' => "Объем",
+    'LAN_VERSION' => "Версия",
+    'LAN_DOWNLOAD' => "Скачать",
+    'LAN_DOWNLOAD_NO_PERMISSION' => "Файл не найден, или недостаточно прав на его загрузку!",
+    'LAN_WEBSITE' => "Сайт",
+    'LAN_COMMENTS' => "Комментарии",
+    'LAN_LOCATION' => "Местоположение",
+    'LAN_NO_RECORDS_FOUND' => "Записи не найдены",
+    'LAN_RATING' => "Рейтинг",
+    'LAN_IMAGE' => "Изображение",
+    'LAN_ABOUT' => "Информация",
+    'LAN_TITLE' => "Заголовок",
+    'LAN_MESSAGE' => "Сообщение",
+    'LAN_USER' => "Пользователь",
+    'LAN_EMAIL' => "Адрес эл. почты",
+    'LAN_WROTE' => "цитата от:",
+    'LAN_RE_ORDER' => "Изменить порядок",
+    'LAN_RELATED' => "Похожие темы",
+    'LAN_CLOSE' => "Закрыть",
+    'LAN_EXPAND' => "Развернуть",
+    'LAN_LIST' => "Список",
+    'LAN_DATESTAMP' => "Дата",
+    'LAN_SUBJECT' => "Тема",
+    'LAN_ENTER_USRNAME_EMAIL' => "Введите ваш логин или email",
+    'LAN_PWD_REQUIRED' => "Требуется пароль",
+    'LAN_SHOW' => "Показать",
+    'LAN_GENERATE' => "Применить",
+    'LAN_SUMMARY' => "Краткое описание",
+    'LAN_REQUIRED_BLANK' => "Заполнены не все обязательные поля",
+    'LAN_PLEASEWAIT' => "Подождите пожалуйста",
+    'LAN_CHOOSE_FILE' => "Выберите файл",
+    'LAN_REQUIRED' => "Обязательно",
+    'LAN_UNSUBSCRIBE_SIGN_IN' => "Эта ссылка для отказа от подписки больше недействительна. Войдите, чтобы управлять подписками в [Ваших настройках].",
+    'LAN_LINK_SCRIPT_SCHEME_REFUSED' => "Только участники класса, которому разрешено публиковать &lt;script&gt; и подобные теги, могут сохранять адрес, начинающийся с javascript:, vbscript: или data:.",
+    'LAN_DEVELOPERMODE_CHECK' => "[b] Режим разработчика включен. Используйте этот режим только при разработке! [/b] [br] Отключите режим разработчика при использовании веб-сайта в реальном времени. Когда включен режим разработчика, конфиденциальная информация может быть показана публично!",
+];

@@ -7,8 +7,10 @@
  * GNU General Public License (http://www.gnu.org/licenses/gpl.txt)
  * Translated by net1313 $ 2017/12/16 $
  */
- 
-define("LAN_PLUGIN_POLL_NAME", "Опросы");
-define("LAN_PLUGIN_POLL_DESCRIPTION", "Плагин позволяет организовать голосование пользователей либо в меню, либо на форуме.");
 
-?>
+
+
+return [
+    'LAN_PLUGIN_POLL_NAME' => "Опросы",
+    'LAN_PLUGIN_POLL_DESCRIPTION' => "Плагин позволяет организовать голосование пользователей либо в меню, либо на форуме.",
+];

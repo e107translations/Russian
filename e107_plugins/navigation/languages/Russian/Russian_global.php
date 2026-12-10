@@ -1,3 +1,7 @@
 <?php
 
-define("LAN_PLUGIN_NAVIGATION_NAME", "Навигация");
+
+
+return [
+    'LAN_PLUGIN_NAVIGATION_NAME' => "Навигация",
+];

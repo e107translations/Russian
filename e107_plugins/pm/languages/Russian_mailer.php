@@ -22,12 +22,15 @@
  *	@subpackage	pm
  *	@version 1.0 $Id$;
  */
-define("LAN_EC_PM_01", "");
-define("LAN_EC_PM_02", "");
-define("LAN_EC_PM_03", "");
-define("LAN_EC_PM_04", "Обработчик ЛС");
-define("LAN_EC_PM_05", "Массовая обработка отправки ЛС");
-define("LAN_EC_PM_06", "Начать массовую обработку ЛС для [y] получателей ");
-define("LAN_EC_PM_07", "");
 
-?>
+
+
+return [
+    'LAN_EC_PM_01' => "",
+    'LAN_EC_PM_02' => "",
+    'LAN_EC_PM_03' => "",
+    'LAN_EC_PM_04' => "Обработчик ЛС",
+    'LAN_EC_PM_05' => "Массовая обработка отправки ЛС",
+    'LAN_EC_PM_06' => "Начать массовую обработку ЛС для [y] получателей ",
+    'LAN_EC_PM_07' => "",
+];

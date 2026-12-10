@@ -9,26 +9,31 @@
 |        $Author: net1313 https://e107-ru.com $
 +---------------------------------------------------------------+
 */
-define("LANDT_01", "год");
-define("LANDT_02", "месяц");
-define("LANDT_03", "неделя");
-define("LANDT_04", "день");
-define("LANDT_05", "час");
-define("LANDT_06", "минута");
-define("LANDT_07", "секунда");
-define("LANDT_01s", "лет");
-define("LANDT_02s", "мес.");
-define("LANDT_03s", "недели");
-define("LANDT_04s", "дней");
-define("LANDT_05s", "час.");
-define("LANDT_06s", "минут");
-define("LANDT_07s", "сек.");
-define("LANDT_08", "мин.");
-define("LANDT_08s", "мин.");
-define("LANDT_09", "секунд");
-define("LANDT_09s", "сек.");
-define("LANDT_AGO", "назад");
-define("LANDT_IN", "в");
-define("LANDT_10", "Только что");
-define("LANDT_XAGO", "[x] назад");
-define("LANDT_INX", " [x]");
+
+
+
+return [
+    'LANDT_01' => "год",
+    'LANDT_02' => "месяц",
+    'LANDT_03' => "неделя",
+    'LANDT_04' => "день",
+    'LANDT_05' => "час",
+    'LANDT_06' => "минута",
+    'LANDT_07' => "секунда",
+    'LANDT_01s' => "лет",
+    'LANDT_02s' => "мес.",
+    'LANDT_03s' => "недели",
+    'LANDT_04s' => "дней",
+    'LANDT_05s' => "час.",
+    'LANDT_06s' => "минут",
+    'LANDT_07s' => "сек.",
+    'LANDT_08' => "мин.",
+    'LANDT_08s' => "мин.",
+    'LANDT_09' => "секунд",
+    'LANDT_09s' => "сек.",
+    'LANDT_AGO' => "назад",
+    'LANDT_IN' => "в",
+    'LANDT_10' => "Только что",
+    'LANDT_XAGO' => "[x] назад",
+    'LANDT_INX' => " [x]",
+];

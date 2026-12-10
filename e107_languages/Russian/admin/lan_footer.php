@@ -10,23 +10,27 @@
 +---------------------------------------------------------------+
 */
 
-define("FOOTLAN_1", "Сайт");
-define("FOOTLAN_2", "Главный администратор");
-define("FOOTLAN_3", "Версия");
-define("FOOTLAN_4", "сборка");
-define("FOOTLAN_5", "Тема администратора");
-define("FOOTLAN_6", "автор");
-define("FOOTLAN_7", "Информация");
-define("FOOTLAN_8", "Дата установки");
-define("FOOTLAN_9", "Сервер");
-define("FOOTLAN_10", "хост");
-define("FOOTLAN_11", "Версия PHP");
-define("FOOTLAN_12", "MySQL");
-define("FOOTLAN_13", "Информация о сайте");
-define("FOOTLAN_14", "Показать документацию");
-define("FOOTLAN_15", "Документация");
-define("FOOTLAN_16", "База данных");
-define("FOOTLAN_17", "Кодировка");
-define("FOOTLAN_18", "Тема сайта");
-define("FOOTLAN_19", "Текущее серверное время");
-define("FOOTLAN_20", "Уровень безопасности");
+
+
+return [
+    'FOOTLAN_1' => "Сайт",
+    'FOOTLAN_2' => "Главный администратор",
+    'FOOTLAN_3' => "Версия",
+    'FOOTLAN_4' => "сборка",
+    'FOOTLAN_5' => "Тема администратора",
+    'FOOTLAN_6' => "автор",
+    'FOOTLAN_7' => "Информация",
+    'FOOTLAN_8' => "Дата установки",
+    'FOOTLAN_9' => "Сервер",
+    'FOOTLAN_10' => "хост",
+    'FOOTLAN_11' => "Версия PHP",
+    'FOOTLAN_12' => "MySQL",
+    'FOOTLAN_13' => "Информация о сайте",
+    'FOOTLAN_14' => "Показать документацию",
+    'FOOTLAN_15' => "Документация",
+    'FOOTLAN_16' => "База данных",
+    'FOOTLAN_17' => "Кодировка",
+    'FOOTLAN_18' => "Тема сайта",
+    'FOOTLAN_19' => "Текущее серверное время",
+    'FOOTLAN_20' => "Уровень безопасности",
+];

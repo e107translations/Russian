@@ -11,21 +11,27 @@
  * $Date 2018/04/21 $
  * $Author net1313 $
  */
-define ("PMLAN_PM", "Личные сообщения");
-define("LAN_PLUGIN_PM_NAME", "Личные сообщения");
-define("LAN_PLUGIN_PM_DESCRIPTION", "Система обмена личными сообщениями. Внутренняя почта сайта.");
-define("LAN_PLUGIN_PM_URL_DEFAULT_LABEL", "По умолчанию");
-define("LAN_PLUGIN_PM_URL_DEFAULT_DESCR", "По умолчанию");
-define("LAN_PLUGIN_PM_INBOX", "Входящие");
-define("LAN_PLUGIN_PM_OUTBOX", "Исходящие");
-define("LAN_PLUGIN_PM_NEW", "Отправить ЛС");
-define("LAN_PLUGIN_PM_TO", "Кому");
-define("LAN_PLUGIN_PM_FROM", "От");
-define("LAN_PLUGIN_PM_SUB", "Тема сообщения");
-define("LAN_PLUGIN_PM_MESS", "Сообщение");
-define("LAN_PLUGIN_PM_READ", "Читать");
-define("LAN_PLUGIN_PM_DEL", "Удалить ЛС");
-define("LAN_PLUGIN_PM_ATTACHMENT", "Вложения");
-define("LAN_PLUGIN_PM_SIZE", "Размер");
-define("LAN_PLUGIN_PM_PERMISSION", "Настройки, квоты и очистка личных сообщений, а также чтение сообщений всех пользователей");
-?>
+
+
+
+return [
+    'PMLAN_PM' => "Личные сообщения",
+    'LAN_PLUGIN_PM_NAME' => "Личные сообщения",
+    'LAN_PLUGIN_PM_DESCRIPTION' => "Система обмена личными сообщениями. Внутренняя почта сайта.",
+    'LAN_PLUGIN_PM_URL_DEFAULT_LABEL' => "По умолчанию",
+    'LAN_PLUGIN_PM_URL_DEFAULT_DESCR' => "По умолчанию",
+    'LAN_PLUGIN_PM_INBOX' => "Входящие",
+    'LAN_PLUGIN_PM_OUTBOX' => "Исходящие",
+    'LAN_PLUGIN_PM_NEW' => "Отправить ЛС",
+    'LAN_PLUGIN_PM_TO' => "Кому",
+    'LAN_PLUGIN_PM_FROM' => "От",
+    'LAN_PLUGIN_PM_SUB' => "Тема сообщения",
+    'LAN_PLUGIN_PM_MESS' => "Сообщение",
+    'LAN_PLUGIN_PM_READ' => "Читать",
+    'LAN_PLUGIN_PM_DEL' => "Удалить ЛС",
+    'LAN_PLUGIN_PM_ATTACHMENT' => "Вложения",
+    'LAN_PLUGIN_PM_SIZE' => "Размер",
+    'LAN_PLUGIN_PM_NAV' => "Личные сообщения",
+    'LAN_PLUGIN_PM_UNREAD' => "не прочитано",
+    'LAN_PLUGIN_PM_PERMISSION' => "Настройки, квоты и очистка личных сообщений, а также чтение сообщений всех пользователей",
+];

@@ -8,8 +8,12 @@
  * 
  *    e107 website system - Language File.
  */
-define("LAN_PLUGIN_RSS_NAME", "RSS Каналы");
-define("LAN_PLUGIN_RSS_DESCRIPTION", "RSS Каналы для вашего сайта.");
-define("LAN_PLUGIN_RSS_SUBSCRIBE", "Подписаться");
-define("LAN_PLUGIN_RSS_SUBSCRIBE_TO", "Подписаться на [x]");
-?>
+
+
+
+return [
+    'LAN_PLUGIN_RSS_NAME' => "RSS Каналы",
+    'LAN_PLUGIN_RSS_DESCRIPTION' => "RSS Каналы для вашего сайта.",
+    'LAN_PLUGIN_RSS_SUBSCRIBE' => "Подписаться",
+    'LAN_PLUGIN_RSS_SUBSCRIBE_TO' => "Подписаться на [x]",
+];

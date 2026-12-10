@@ -7,16 +7,18 @@
 +----------------------------------------------------------------------------+
 */
 
-define("LAN_THEMEPREF_00", "Визуальная символика");
-define("LAN_THEMEPREF_01", "Расположение панели навигации");
-define("LAN_THEMEPREF_02", "Расположение блока Регистрации/Входа");
-define("LAN_THEMEPREF_03", "Стили Bootswatch");
-define("LAN_THEMEPREF_04", "Название Сайта");
-define("LAN_THEMEPREF_05", "Логотип");
-define("LAN_THEMEPREF_06", "Логотип &amp; Название сайта");
-define("LAN_THEMEPREF_07", "слева");
-define("LAN_THEMEPREF_08", "справа");
-define("LAN_THEMEPREF_09", "сверху");
-define("LAN_THEMEPREF_10", "снизу");
 
-?>
+
+return [
+    'LAN_THEMEPREF_00' => "Визуальная символика",
+    'LAN_THEMEPREF_01' => "Расположение панели навигации",
+    'LAN_THEMEPREF_02' => "Расположение блока Регистрации/Входа",
+    'LAN_THEMEPREF_03' => "Стили Bootswatch",
+    'LAN_THEMEPREF_04' => "Название Сайта",
+    'LAN_THEMEPREF_05' => "Логотип",
+    'LAN_THEMEPREF_06' => "Логотип &amp; Название сайта",
+    'LAN_THEMEPREF_07' => "слева",
+    'LAN_THEMEPREF_08' => "справа",
+    'LAN_THEMEPREF_09' => "сверху",
+    'LAN_THEMEPREF_10' => "снизу",
+];

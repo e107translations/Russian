@@ -9,432 +9,451 @@
 |        $Author: net1313 $https://e107-ru.com
 +---------------------------------------------------------------+
 */
-define("ADLAN_0", "Новости");
-define("ADLAN_1", "Управление элементами Новостей");
-define("ADLAN_2", "Создать новость");
-define("ADLAN_3", "Список Новостей");
-define("ADLAN_3a", "Параметры Новостей");
-define("ADLAN_5", "Редактирование настроек сайта");
-define("ADLAN_6", "Меню");
-define("ADLAN_7", "Порядок расположения меню");
-define("ADLAN_8", "Администраторы");
-define("ADLAN_9", "Управление правами администраторов");
-define("ADLAN_10", "Пароль Админа");
-define("ADLAN_11", "Измените свой пароль");
-define("ADLAN_12", "Документация");
-define("ADLAN_13", "Документация системы");
-define("ADLAN_25", "Управление загрузками");
-define("ADLAN_28", "Приветствие");
-define("ADLAN_29", "Установить постоянное приветствие");
-define("ADLAN_30", "Файловый менеджер");
-define("ADLAN_31", "Управлять/загружать файлы");
-define("ADLAN_34", "Банлист");
-define("ADLAN_35", "Бан посетителей");
-define("ADLAN_36", "Пользователи");
-define("ADLAN_37", "Модерация пользователей");
-define("ADLAN_38", "Классы юзеров");
-define("ADLAN_39", "Управление классами пользователей");
-define("ADLAN_40", "Техобслуживание");
-define("ADLAN_41", "Закрыть сайт на техническое обслуживание");
-define("ADLAN_42", "Страницы/Меню");
-define("ADLAN_43", "Создание пунктов меню");
-define("ADLAN_44", "База данных");
-define("ADLAN_45", "Утилиты БД");
-define("ADLAN_47", "Добро пожаловать");
-define("ADLAN_48", "Залогинен");
-define("ADLAN_49", "Главный Администратор");
-define("ADLAN_51", "Войдите, чтобы получить доступ к администрации области");
-define("ADLAN_52", "Главная страница администратора");
-define("ADLAN_53", "Написать администратору");
-define("ADLAN_58", "Смайлики");
-define("ADLAN_59", "Настройка смайликов");
-define("ADLAN_60", "Главная страница");
-define("ADLAN_61", "Настройка Главной");
-define("ADLAN_66", "Мета-теги");
-define("ADLAN_67", "Управление мета-тегами");
-define("ADLAN_68", "Информация PHP");
-define("ADLAN_69", "Страница информации PHP");
-define("ADLAN_72", "Загрузки на сервер");
-define("ADLAN_73", "Настройка общедоступной загрузки файлов на сервер");
-define("ADLAN_74", "Кэш системы");
-define("ADLAN_75", "Установить статус кэша");
-define("ADLAN_78", "Дополнительные поля");
-define("ADLAN_79", "Настроить пользовательские поля");
-define("ADLAN_86", "Запрещено");
-define("ADLAN_87", "Доступ запрещен!");
-define("ADLAN_89", "Логин");
-define("ADLAN_90", "Пароль");
-define("ADLAN_91", "Войти");
-define("ADLAN_92", "Пожалуйста войдите, для перехода к Админцентру...");
-define("ADLAN_93", "Функции администратора");
-define("ADLAN_95", "Управление Плагинами");
-define("ADLAN_98", "Плагины");
-define("ADLAN_99", "Установка и настройка плагинов");
-define("ADLAN_102", "Прошло более 30 дней с тех пор, как вы меняли пароль главного администратора -");
-define("ADLAN_103", "Нажмите здесь, чтобы сменить пароль");
-define("ADLAN_104", "Безопасность");
-define("ADLAN_105", "Изображения");
-define("ADLAN_106", "Настройки изображений");
-define("ADLAN_110", "Пользователей");
-define("ADLAN_111", "Непроверенных");
-define("ADLAN_112", "Забаненных");
-define("ADLAN_116", "Логи админов...");
-define("ADLAN_117", "Показать все записи");
-define("ADLAN_118", "Очистить журнал");
-define("ADLAN_119", "Непроверенных присланных ссылок");
-define("ADLAN_120", "Доступен апгрейд базы данных, нажмите на кнопку для установки...");
-define("ADLAN_121", "Установить");
-define("ADLAN_122", "Обновление готово к установке! Разархивировать и установить в [x]");
-define("ADLAN_132", "Язык");
-define("ADLAN_133", "по умолчанию");
-define("ADLAN_135", "Лог Администратора");
-define("ADLAN_136", "Почта");
-define("ADLAN_137", "Настройки эл. почты и рассылки");
-define("ADLAN_138", "Ссылки");
-define("ADLAN_139", "Управление ссылками");
-define("ADLAN_140", "Темы");
-define("ADLAN_141", "Установка и настройка тем");
-define("ADLAN_143", "Настройки поиска");
-define("ADLAN_144", "Вы находитесь в режиме просмотра, чтобы переключиться в расширенный режим");
-define("ADLAN_145", "Нажмите здесь");
-define("ADLAN_146", "Неудачные попытки входа");
-define("ADLAN_147", "Инспектор файлов");
-define("ADLAN_148", "Сканировать файлы сайта");
-define("ADLAN_149", "Уведомления");
-define("ADLAN_150", "Уведомления для Админа по эл. почте");
-define("ADLAN_151", "Главная");
-define("ADLAN_153", "Админцентр");
-define("ADLAN_154", "Ошибка соединения с Sourceforge для проверки наличия новой версии");
-define("ADLAN_155", "Системные Логи");
-define("ADLAN_156", "Журнал администратора, аудит пользователей, ротация логов");
-define("ADLAN_157", "Планировщик задач");
-define("ADLAN_158", "Планировщик и автоматизированное обслуживание");
-define("ADLAN_159", "Настройки URL");
-define("ADLAN_160", "Настройка URL-адресов сайта");
-define("ADLAN_161", "Настраиваемые поля?");
-define("ADLAN_162", "Доступна новая версия темы вашего сайта:");
-define("ADLAN_163", "Доступна новая версия установленного плагина:");
-define("ADLAN_164", "Успешная авторизация как [x].");
-define("ADLAN_165", "Работает на e107");
-define("ADLAN_166", "Вернуться на сайт");
-define("ADLAN_167", "Неотправленные сообщения эл. почты");
-define("ADLAN_168", "Визитов");
-define("ADLAN_169", "Новые");
-define("ADLAN_170", "Эти статистические данные предназначены только для демонстрационных целей");
-define("ADLAN_171", "Установить плагин статистики сайта");
-define("ADLAN_185", "Переключить Боковую панель");
-define("ADLAN_186", "Старые файлы могут быть безопасно удалены из системы:");
-define("ADLAN_187", "Не удается создать [x]. Проверьте разрешения для записи в каталог.");
-define("ADLAN_188", "Указан недопустимый параметр вашего часового пояса [x]. Он был сброшен к UTC. Чтобы изменить, перейдите к Админпанель-> Параметры-> Отображение даты.");
-define("ADLAN_189", "Следующие плагины не совместимы с этой версией e107 и должны быть удалены:");
-define("ADLAN_190", "Нужна помощь?");
-define("ADLAN_191", "Обращайтесь к нашему сообществу [бесплатная поддержка] для решения проблем с обновлением, если такое случится.");
-define("ADLAN_192", "Обращайтесь к нашему сообществу [бесплатная поддержка] если возникнут проблемы системы e107.");
-define("ADLAN_193", "Нет необходимых прав на запись в каталог [x]. Исправте перед тем как начать.");
-define("ADLAN_194", "Обнаружен каталог аватаров. Убедитесь, что на [x]avatars/ выставленны права на запись. Исправте перед тем как начать.");
-define("ADLAN_195", "Старый каталог перемещен в резервную папку");
-define("ADLAN_CL_2", "Пользователи");
-define("ADLAN_CL_3", "Контент");
-define("ADLAN_CL_4", "Камменты");
-define("ADLAN_CL_5", "Файлы");
-define("ADLAN_CL_6", "Инструменты");
-define("ADLAN_CL_7", "Плагины");
-define("ADLAN_CL_8", "Разное");
-define("ADLAN_LAT_1", "Что изменилось");
-define("ADLAN_LAT_2", "Сообщенные новости");
-define("ADLAN_LAT_5", "Сообщенные ссылки");
-define("ADLAN_LAT_6", "Жалобы модератору");
-define("ADLAN_LAT_7", "Файлы в загрузках");
-define("ADLAN_LAT_8", "Сообщения администратору");
-define("ADLAN_LAT_9", "Неразмещенные комментарии");
-define("ADLAN_ERR_3", "В каталогах загрузок найден один, или несколько файлов с расширениями, которых нет в списке разрешенных. Возможно они были размещены злоумышленником, и в таком случае должны быть [b]немедленно[/b] удалены.
+
+
+
+return [
+    'ADLAN_0' => "Новости",
+    'ADLAN_1' => "Управление элементами Новостей",
+    'ADLAN_2' => "Создать новость",
+    'ADLAN_3' => "Список Новостей",
+    'ADLAN_3a' => "Параметры Новостей",
+    'ADLAN_5' => "Редактирование настроек сайта",
+    'ADLAN_6' => "Меню",
+    'ADLAN_7' => "Порядок расположения меню",
+    'ADLAN_8' => "Администраторы",
+    'ADLAN_9' => "Управление правами администраторов",
+    'ADLAN_10' => "Пароль Админа",
+    'ADLAN_11' => "Измените свой пароль",
+    'ADLAN_12' => "Документация",
+    'ADLAN_13' => "Документация системы",
+    'ADLAN_25' => "Управление загрузками",
+    'ADLAN_28' => "Приветствие",
+    'ADLAN_29' => "Установить постоянное приветствие",
+    'ADLAN_30' => "Файловый менеджер",
+    'ADLAN_31' => "Управлять/загружать файлы",
+    'ADLAN_34' => "Банлист",
+    'ADLAN_35' => "Бан посетителей",
+    'ADLAN_36' => "Пользователи",
+    'ADLAN_37' => "Модерация пользователей",
+    'ADLAN_38' => "Классы юзеров",
+    'ADLAN_39' => "Управление классами пользователей",
+    'ADLAN_40' => "Техобслуживание",
+    'ADLAN_41' => "Закрыть сайт на техническое обслуживание",
+    'ADLAN_42' => "Страницы/Меню",
+    'ADLAN_43' => "Создание пунктов меню",
+    'ADLAN_44' => "База данных",
+    'ADLAN_45' => "Утилиты БД",
+    'ADLAN_47' => "Добро пожаловать",
+    'ADLAN_48' => "Залогинен",
+    'ADLAN_49' => "Главный Администратор",
+    'ADLAN_51' => "Войдите, чтобы получить доступ к администрации области",
+    'ADLAN_52' => "Главная страница администратора",
+    'ADLAN_53' => "Написать администратору",
+    'ADLAN_58' => "Смайлики",
+    'ADLAN_59' => "Настройка смайликов",
+    'ADLAN_60' => "Главная страница",
+    'ADLAN_61' => "Настройка Главной",
+    'ADLAN_66' => "Мета-теги",
+    'ADLAN_67' => "Управление мета-тегами",
+    'ADLAN_68' => "Информация PHP",
+    'ADLAN_69' => "Страница информации PHP",
+    'ADLAN_72' => "Загрузки на сервер",
+    'ADLAN_73' => "Настройка общедоступной загрузки файлов на сервер",
+    'ADLAN_74' => "Кэш системы",
+    'ADLAN_75' => "Установить статус кэша",
+    'ADLAN_78' => "Дополнительные поля",
+    'ADLAN_79' => "Настроить пользовательские поля",
+    'ADLAN_86' => "Запрещено",
+    'ADLAN_87' => "Доступ запрещен!",
+    'ADLAN_89' => "Логин",
+    'ADLAN_90' => "Пароль",
+    'ADLAN_91' => "Войти",
+    'ADLAN_92' => "Пожалуйста войдите, для перехода к Админцентру...",
+    'ADLAN_93' => "Функции администратора",
+    'ADLAN_95' => "Управление Плагинами",
+    'ADLAN_98' => "Плагины",
+    'ADLAN_99' => "Установка и настройка плагинов",
+    'ADLAN_102' => "Прошло более 30 дней с тех пор, как вы меняли пароль главного администратора -",
+    'ADLAN_103' => "Нажмите здесь, чтобы сменить пароль",
+    'ADLAN_104' => "Безопасность",
+    'ADLAN_105' => "Изображения",
+    'ADLAN_106' => "Настройки изображений",
+    'ADLAN_110' => "Пользователей",
+    'ADLAN_111' => "Непроверенных",
+    'ADLAN_112' => "Забаненных",
+    'ADLAN_116' => "Логи админов...",
+    'ADLAN_117' => "Показать все записи",
+    'ADLAN_118' => "Очистить журнал",
+    'ADLAN_119' => "Непроверенных присланных ссылок",
+    'ADLAN_120' => "Доступен апгрейд базы данных, нажмите на кнопку для установки...",
+    'ADLAN_121' => "Установить",
+    'ADLAN_122' => "Обновление готово к установке! Разархивировать и установить в [x]",
+    'ADLAN_132' => "Язык",
+    'ADLAN_133' => "по умолчанию",
+    'ADLAN_135' => "Лог Администратора",
+    'ADLAN_136' => "Почта",
+    'ADLAN_137' => "Настройки эл. почты и рассылки",
+    'ADLAN_138' => "Ссылки",
+    'ADLAN_139' => "Управление ссылками",
+    'ADLAN_140' => "Темы",
+    'ADLAN_141' => "Установка и настройка тем",
+    'ADLAN_143' => "Настройки поиска",
+    'ADLAN_144' => "Вы находитесь в режиме просмотра, чтобы переключиться в расширенный режим",
+    'ADLAN_145' => "Нажмите здесь",
+    'ADLAN_146' => "Неудачные попытки входа",
+    'ADLAN_147' => "Инспектор файлов",
+    'ADLAN_148' => "Сканировать файлы сайта",
+    'ADLAN_149' => "Уведомления",
+    'ADLAN_150' => "Уведомления для Админа по эл. почте",
+    'ADLAN_151' => "Главная",
+    'ADLAN_153' => "Админцентр",
+    'ADLAN_154' => "Ошибка соединения с Sourceforge для проверки наличия новой версии",
+    'ADLAN_155' => "Системные Логи",
+    'ADLAN_156' => "Журнал администратора, аудит пользователей, ротация логов",
+    'ADLAN_157' => "Планировщик задач",
+    'ADLAN_158' => "Планировщик и автоматизированное обслуживание",
+    'ADLAN_159' => "Настройки URL",
+    'ADLAN_160' => "Настройка URL-адресов сайта",
+    'ADLAN_161' => "Настраиваемые поля?",
+    'ADLAN_162' => "Доступна новая версия темы вашего сайта:",
+    'ADLAN_163' => "Доступна новая версия установленного плагина:",
+    'ADLAN_164' => "Успешная авторизация как [x].",
+    'ADLAN_165' => "Работает на e107",
+    'ADLAN_166' => "Вернуться на сайт",
+    'ADLAN_167' => "Неотправленные сообщения эл. почты",
+    'ADLAN_168' => "Визитов",
+    'ADLAN_169' => "Новые",
+    'ADLAN_170' => "Эти статистические данные предназначены только для демонстрационных целей",
+    'ADLAN_171' => "Установить плагин статистики сайта",
+    'ADLAN_185' => "Переключить Боковую панель",
+    'ADLAN_186' => "Старые файлы могут быть безопасно удалены из системы:",
+    'ADLAN_187' => "Не удается создать [x]. Проверьте разрешения для записи в каталог.",
+    'ADLAN_188' => "Указан недопустимый параметр вашего часового пояса [x]. Он был сброшен к UTC. Чтобы изменить, перейдите к Админпанель-> Параметры-> Отображение даты.",
+    'ADLAN_189' => "Следующие плагины не совместимы с этой версией e107 и должны быть удалены:",
+    'ADLAN_190' => "Нужна помощь?",
+    'ADLAN_191' => "Обращайтесь к нашему сообществу [бесплатная поддержка] для решения проблем с обновлением, если такое случится.",
+    'ADLAN_192' => "Обращайтесь к нашему сообществу [бесплатная поддержка] если возникнут проблемы системы e107.",
+    'ADLAN_193' => "Нет необходимых прав на запись в каталог [x]. Исправте перед тем как начать.",
+    'ADLAN_194' => "Обнаружен каталог аватаров. Убедитесь, что на [x]avatars/ выставленны права на запись. Исправте перед тем как начать.",
+    'ADLAN_195' => "Старый каталог перемещен в резервную папку",
+    'ADLAN_CL_2' => "Пользователи",
+    'ADLAN_CL_3' => "Контент",
+    'ADLAN_CL_4' => "Камменты",
+    'ADLAN_CL_5' => "Файлы",
+    'ADLAN_CL_6' => "Инструменты",
+    'ADLAN_CL_7' => "Плагины",
+    'ADLAN_CL_8' => "Разное",
+    'ADLAN_LAT_1' => "Что изменилось",
+    'ADLAN_LAT_2' => "Сообщенные новости",
+    'ADLAN_LAT_5' => "Сообщенные ссылки",
+    'ADLAN_LAT_6' => "Жалобы модератору",
+    'ADLAN_LAT_7' => "Файлы в загрузках",
+    'ADLAN_LAT_8' => "Сообщения администратору",
+    'ADLAN_LAT_9' => "Неразмещенные комментарии",
+    'ADLAN_ERR_3' => "В каталогах загрузок найден один, или несколько файлов с расширениями, которых нет в списке разрешенных. Возможно они были размещены злоумышленником, и в таком случае должны быть [b]немедленно[/b] удалены.
 Вы [b]не[/b] должны открывать эти файлы, так как это может спровоцировать выполнение вредоносного кода. Например, не открывайте их с помощью браузера.
 Если считаете эти файлы безопасными, то вероятно, что расширения файлов по какой-то причине больше не находятся в списке разрешенных и вам следует обновить, или дополнить список (см. Админпанель/Параметры --> Загрузка файлов). Вы не должны разрешать загрузку с расширениями .html, .txt, и т.д., так как злоумышленник может загрузить файл, который включает в себя вредоносный JavaScript. И конечно же Вы не должны разрешать загрузку файлов .php, или любой другой тип выполняемых скриптов.
-Ниже приведен список файлов, которые могут быть потенциально опасны:");
-define("LAN_CREATE", "Создать");
-define("LAN_MANAGE", "Управление");
-define("LAN_UPDATE", "Обновить");
-define("LAN_UPDATES", "Обновления");
-define("LAN_INSTALLED", "Установлен");
-define("LAN_LAST_UPDATED", "Последнее обновление");
-define("LAN_UPDATE_AVAILABLE", "Доступно обновление");
-define("LAN_ADD", "Добавить");
-define("LAN_REMOVE", "Удалить");
-define("LAN_ADD_MORE", "Добавить еще");
-define("LAN_MULTIPLE_CHOICE", "Множественный выбор");
-define("LAN_SAVE", "Сохранить");
-define("LAN_SAVED", "Сохранено");
-define("LAN_SETSAVED", "Ваши настройки были сохранены");
-define("LAN_NOCHANGE_NOTSAVED", "Осталось без изменений - не сохранено");
-define("LAN_CONFIRMDEL", "Подтвердите, что вы хотите удалить");
-define("LAN_ERRORS", "Ошибки");
-define("LAN_MESSAGES", "Сообщения");
-define("LAN_DATA", "Данные");
-define("LAN_OPTIONS", "Опции");
-define("LAN_BASIC_OPTIONS", "Основные параметры");
-define("LAN_PREFS", "Параметры");
-define("LAN_DELETED", "Успешно удалено");
-define("LAN_UPDATED", "Успешно обновлено");
-define("LAN_CREATED", "Успешно создано");
-define("LAN_CREATED_FAILED", "Не удалось создать");
-define("LAN_DELETED_FAILED", "Не удалось удалить");
-define("LAN_UPDATED_FAILED", "Не удалось обновить");
-define("LAN_NO_CHANGE", "Обновление не удалось, так как никакие изменения не были внесены.");
-define("LAN_TRY_AGAIN", "Пожалуйста, попробуйте снова");
-define("LAN_NEVER", "Не истекает");
-define("LAN_PRUNE", "Удалить");
-define("LAN_RESET", "Сброс");
-define("LAN_CLEAR", "Очистить");
-define("LAN_ADD_ALL", "Добавьте все");
-define("LAN_CLEAR_ALL", "Очистить все");
-define("LAN_CLICK_HERE", "НАЖМИТЕ ЗДЕСЬ");
-define("LAN_UNKNOWN", "Неизвестно");
-define("LAN_ALL", "Все");
-define("LAN_IMPORT", "Импорт");
-define("LAN_NOTWRITABLE", " Недоступен для записи, нужно установить права CHMOD 777 для файла или каталога.");
-define("LAN_NOTREADABLE", "Недоступен для чтения");
-define("LAN_MISSING", "Отсутствует");
-define("LAN_UNUSED", "Неиспользуемые");
-define("LAN_SESSION", "Сессия");
-define("LAN_TOOLTIP", "Всплывающая подсказка");
-define("LAN_TIME", "Время");
-define("LAN_EMPTY", "В базе данных еще нет записей");
-define("LAN_EXISTING", "Существующие записи");
-define("LAN_DEFAULT_TABLE_DATA", "Добавить в таблицу данные по умолчанию:");
-define("LAN_CONFDELETE", "Подтвердить удаление");
-define("LAN_PLUGIN", "Плагины");
-define("LAN_PLUGIN_FOLDER", "Каталог плагинов");
-define("LAN_THEMES", "Темы");
-define("LAN_THEME", "Тема");
-define("LAN_CORE", "Ядро");
-define("LAN_LATEST_e107_NEWS", "Новости официального сайта е107");
-define("LAN_WEBSITE_STATUS", "Статистика сайта");
-define("LAN_STATS", "Статистика");
-define("LAN_ONLINE", "Онлайн");
-define("LAN_ORDER", "Последовательность");
-define("LAN_ASC", "ПО ВОЗРАСТАНИЮ");
-define("LAN_DESC", "ПО УБЫВАНИЮ");
-define("LAN_SELECT", "Выбор...");
-define("LAN_ADMIN", "Администратор");
-define("LAN_ROOT", "Root");
-define("LAN_LINE", "Строка");
-define("LAN_SHORTCODES", "Шорткоды");
-define("LAN_DISPLAYOPT", "Изменить параметры отображения");
-define("LAN_TIMESTAMP", "Время");
-define("LAN_PAGE", "Страница");
-define("LAN_AGENT", "АГЕНТ");
-define("LAN_LANG", "Язык");
-define("LAN_APPROVE", "Одобрить");
-define("LAN_OPTIONAL", "Необязательно");
-define("LAN_INACTIVE", "Не активен");
-define("LAN_ACTIVATE", "Активировать");
-define("LAN_ACCEPT", "Утвердить");
-define("LAN_PASSWORD_WARNING", "Настоятельно рекомендуется, чтобы вы [изменили кодировку пароля] на PHP по умолчанию. (Хэши паролей будут автоматически обновляться во время входа поьзователя в систему.)");
-define("LAN_PENDING", "Не утверждено");
-define("LAN_SUBMITTED", "Отправленые");
-define("LAN_POSTED_BY_X", "Автор сообщения [x] [y]");
-define("LAN_VIEW_ALL", "Смотреть все");
-define("LAN_BAN", "Запрет");
-define("LAN_PATH", "Путь");
-define("LAN_UPLOAD", "Загрузки на сервер");
-define("LAN_UPLOADS", "Загрузка файлов");
-define("LAN_UPLOAD_IMAGES", "Загрузить изображения");
-define("LAN_UPLOAD_FILES", "Загрузить файлы");
-define("LAN_UPLOAD_ADDFILE", "Добавить другой файл");
-define("LAN_UPLOAD_CONFIRM", "Любые несохраненные изменения будут потеряны. Продолжить?");
-define("LAN_UPLOAD_777", "Каталог отсутствует или не открыт для записи, установите CHMOD 777 для следующего каталога перед загрузкой на сервер:");
-define("LAN_UPLOAD_SERVEROFF", "Этот параметр отключен, так как загрузка файлов не включена на вашем сервере");
-define("LAN_WIDTH", "Ширина");
-define("LAN_HEIGHT", "Высота");
-define("LAN_ON", "Да");
-define("LAN_OFF", "Нет");
-define("LAN_DISABLE", "Отключить");
-define("LAN_DISABLED", "Выключено");
-define("LAN_ENABLE", "Включить");
-define("LAN_ENABLED", "Включено");
-define("LAN_BOOL_REVERSE", "Инвертировать");
-define("LAN_DETAILS", "Подробнее");
-define("LAN_NOT_AVAILABLE", "Недоступно");
-define("LAN_AUTO_GENERATED", "Автоматически генерируемые");
-define("LAN_AUTOMATION", "Автоматически");
-define("LAN_PRESET_CONFIRMSAVE", "Сохранить для этой страницы текущие значения формы как значения по умолчанию?");
-define("LAN_CONFIGURE", "Настройка");
-define("LAN_NOPERMISSION", "нет достаточных прав");
-define("LAN_NO_ADMIN_PERMISSION", "У Вас нет прав администратора для [x]");
-define("LAN_CREDITS", "Благодарности");
-define("LAN_NEWVERSION", "Доступна новая версия 107 v[x]");
-define("LAN_CHECKALL", "Выбрать все");
-define("LAN_UNCHECKALL", "Отменить выбор");
-define("LAN_DELCHECKED", "Удалить выбранное");
-define("LAN_USERCLASS", "Классы юзеров");
-define("LAN_MANAGER", "Управление классом");
-define("LAN_HELP", "Справка");
-define("LAN_CUSTOM", "Свои настройки");
-define("LAN_MENULAYOUT", "Шаблон Меню");
-define("LAN_MEDIAMANAGER", "Медиа");
-define("LAN_MOREINFO", "Подробнее...");
-define("LAN_COMMENTMAN", "Комментарии");
-define("LAN_FILTER", "Фильтр");
-define("LAN_STATUS", "Текущее состояние");
-define("LAN_URL", "URL-адрес");
-define("LAN_OWNER", "Владелец");
-define("LAN_PURCHASE", "Купить");
-define("LAN_DOWNLOADING", "Загрузка");
-define("LAN_ID", "ИД");
-define("LAN_TEST", "Проверить");
-define("LAN_VISIBILITY", "Видимость");
-define("LAN_VISIBLE_TO", "Видно только");
-define("LAN_PARENT", "Родитель");
-define("LAN_ICON", "Значок");
-define("LAN_LOADING", "Загрузка...");
-define("LAN_RUN", "Начать");
-define("LAN_SEFURL", "ЧПУ (sef-url)");
-define("LAN_COPY", "Скопировать");
-define("LAN_KEYWORDS", "Ключевые слова");
-define("LAN_TEMPLATE", "Шаблон отображения");
-define("LAN_TEMPLATES", "Шаблоны");
-define("LAN_DEMO_FORBIDDEN", "В демонстрационном режиме изменения страницы невозможны");
-define("LAN_COPYRIGHT", "Авторское право");
-define("LAN_MANAGEPERMS", "Управление правами доступа");
-define("LAN_PING", "Пинг");
-define("LAN_START", "Дата начала");
-define("LAN_END", "Дата окончания");
-define("LAN_PREVIEW", "Предпросмотр");
-define("LAN_CREATE_CATEGORY", "Создать категорию");
-define("LAN_CREATE_ITEM", "Создать элемент");
-define("LAN_SECURITYL_0", "Искaтель приключений (зaщитa отключенa)");
-define("LAN_SECURITYL_5", "Средний");
-define("LAN_SECURITYL_7", "Высокий");
-define("LAN_SECURITYL_9", "Параноик");
-define("LAN_SECURITYL_10", "Безумный");
-define("LAN_BATCH_LABEL_SELECTED", "Отмеченное...");
-define("LAN_BATCH_LABEL_PREFIX", "Изменить");
-define("LAN_LABEL_LABEL_SELECTED", "Фильтр");
-define("LAN_FILTER_LABEL_PREFIX", "Фильтр -");
-define("LAN_FILTER_LABEL_DISPLAYALL", "Показать все");
-define("LAN_FILTER_LABEL_CLEAR", "Очистить фильтр");
-define("LAN_FILTER_LABEL_TYPED", "(введенные)");
-define("LAN_UI_NOPID_ERROR", "Не установлен [b]Primary ID[/b]");
-define("LAN_UI_BATCHDEL_ERROR", "Пакетное удаление не допускается!");
-define("LAN_UI_404_BODY_ERROR", "Запрошенная страница не найдена!");
-define("LAN_UI_404_TITLE_ERROR", "Страница не найдена");
-define("LAN_UI_404_METHOD_ERROR", "Действие [x] не найдено!");
-define("LAN_UI_403_BODY_ERROR", "Доступ к запрашиваемой странице запрещен");
-define("LAN_UI_403_TITLE_ERROR", "Доступ запрещен");
-define("LAN_UI_FORM_METHOD_ERROR", "ФАТАЛЬНАЯ ошибка: Имя поля [x] недопустимо. Пожалуйста, переименуйте ключ [x] в полях и (если необходимо) в таблице БД.");
-define("LAN_UNKNOWN_ERROR", "Неизвестная ошибка");
-define("LAN_SQL_ERROR", "Ошибка SQL");
-define("LAN_UI_BATCH_UPDATE_SUCCESS", "[x] установлен для записей [y].");
-define("LAN_UI_BATCH_REVERSED_SUCCESS", "[x] записи успешно изменены.");
-define("LAN_UI_BATCH_BOOL_SUCCESS", "[x] записей успешно обновлены.");
-define("LAN_UI_BATCH_DEATTACH_SUCCESS", "[x] удалено из записей [y].");
-define("LAN_UI_BATCH_ROWS_NO_LONGER_LISTED", "Выбранные записи ([x]) больше не находятся в этом списке и остались без изменений.");
-define("LAN_UI_EDIT_LABEL", "Обновление записи #[x]");
-define("LAN_UI_CREATE_LABEL", "Создать новую запись");
-define("LAN_UI_PREF_LABEL", "Параметры");
-define("LAN_UI_DELETE_LABEL", "Подтверждение удаления");
-define("LAN_UI_DELETE_WARNING", "Вы собираетесь удалить [x] из количества записей. Пожалуйста, подтвердите удаление.");
-define("LAN_UI_BATCH_CREATELINK", "Создать ссылку");
-define("LAN_UI_DELETED", "[x] записи успешно удалены!");
-define("LAN_UI_DELETED_FAILED", "[x] записи не найдены и не удаляются!");
-define("LAN_UI_FILE_DELETED", "[x] файл успешно удален!");
-define("LAN_UI_FILE_DELETED_FAILED", "Не удается удалить [x]! Удалите этот файл вручную.");
-define("LAN_UI_BATCH_EXPORT", "Экспорт");
-define("LAN_UI_USING_DATABASE_TABLE", "Таблицы базы данных с помощью [x]");
-define("LAN_UI_TOTAL_RECORDS", "Всего записей: [x]");
-define("LAN_UI_FILTER_PAST_HOUR", "За последний час");
-define("LAN_UI_FILTER_PAST_24_HOURS", "За последние 24 часа");
-define("LAN_UI_FILTER_PAST_WEEK", "На прошлой неделе");
-define("LAN_UI_FILTER_PAST_MONTH", "В прошлом месяце");
-define("LAN_UI_FILTER_PAST_XMONTHS", "Последние [x] Месяцев");
-define("LAN_UI_FILTER_PAST_YEAR", "В прошлом году");
-define("LAN_USER_MANAGEALL", "Управление пользователями, классами и дополнительными полями");
-define("LAN_USER_LIST", "Список пользователей");
-define("LAN_USER_QUICKADD", "Добавить пользователя");
-define("LAN_USER_NOT_FOUND", "Пользователь не найден");
-define("LAN_USER_PRUNE", "Удаление пользователя");
-define("LAN_USER_OPTIONS", "Параметры пользователя");
-define("LAN_USER_RANKS", "Рейтинг пользователей");
-define("LAN_CONTROL_PANEL", "[x] Панель Управления");
-define("LAN_CUSTOM_URL", "URL-адрес");
-define("LAN_CUSTOM_URL_DISABLED", "Отключено или ввести URL");
-define("LAN_GENERAL", "Основные");
-define("LAN_GEN_PW", "Сгенерировать пароль");
-define("LAN_DISPL_PW", "Показать пароль");
-define("LAN_WILL_OVERWRITE_SEF", "Перезапишет текущий SEF URL");
-define("LAN_CAPTION", "Заголовок");
-define("LAN_LIMIT", "Ограничение");
-define("LAN_BASIC", "Основное");
-define("LAN_EXTENDED", "Дополнительное");
-define("LAN_ADVANCED", "Расширенное");
-define("LAN_DISPLAY", "Отображение");
-define("LAN_FOLDER", "Каталог");
-define("LAN_PERSONALIZE_ICONS", "Показывать иконки");
-define("LAN_PERSONALIZE_MENUS", "Показывать меню");
-define("LAN_LATEST_COMMENTS", "Новые комментарии");
-define("LAN_COMMENTS_ALLOWED", "Комментарии разрешены");
-define("LAN_PERSONALIZE", "Персонализация");
-define("LAN_SETTINGS_NOT_SAVED_NO_CHANGES_MADE", "Настройки не сохранены, так как не было внесено никаких изменений");
-define("LAN_DASHBOARD_LAYOUT", "Тема панели управления");
-define("LAN_UNAVAILABLE", "Недоступно");
-define("LAN_UNINSTALL", "Удалить");
-define("LAN_NO_LABEL_PROVIDED", "Ярлык отсустствует");
-define("LAN_NOT_FOUND", "Не найдено!");
-define("LAN_FIELD", "Поле");
-define("LAN_MAINTENANCE", "Техобслуживание");
-define("LAN_RETURN_TO_FRONT_PANEL", "Вернуться к панели управления");
-define("LAN_CHANGE_LANGUAGE", "Изменить локализацию");
-define("LAN_NEWER_VERSION_OF_X", "Новая версия [x] [y] доступна для скачивания.");
-define("LAN_ITEM", "Элемент");
-define("LAN_LOCK", "Отключить");
-define("LAN_SYSTEM_USER", "Пользователь системы");
-define("LAN_ENGINE", "Метод размещения камментов");
-define("LAN_SOURCE", "Источник");
-define("LAN_UPGRADING", "Обновить?");
-define("LAN_DONT_SHOW_AGAIN", "Больше не показывать это сообщение");
-define("LAN_ERROR_CONNECTION", "Не удается подключиться для обновлений. Проверьте настройки брандмауэра, или подключение к Интернету.");
-define("LAN_UI_X_CANT_EQUAL_Y", "[x] не может быть таким же, как [y]");
-define("LAN_UI_VIEW_GRID_LABEL", "Просмотр грида");
-define("LAN_UI_VIEW_LIST_LABEL", "Просмотр списка");
-define("LAN_CHECKING_FOR_UPDATES", "Проверка обновлений");
-define("LAN_UI_FILTER_NEXT_HOUR", "В следующий час");
-define("LAN_UI_FILTER_NEXT_24_HOURS", "В следующие 24 часа");
-define("LAN_UI_FILTER_NEXT_WEEK", "В следующую неделю");
-define("LAN_UI_FILTER_NEXT_MONTH", "В следующий месяц");
-define("LAN_UI_FILTER_NEXT_XMONTHS", "Следующие [x] Месяцы");
-define("LAN_UI_FILTER_NEXT_YEAR", "В следующем году");
-define("LAN_UI_FILTER_IS_EMPTY", "Не указано");
-define("LAN_RECALCULATE_COMMENT_COUNT", "Пересчитать количество комментариев");
-define("LAN_SUCC_RECALCULATE_COMMENT_COUNT", "Комментарии успешно пересчитаны!");
-define("LAN_NO_RESULTS_FOUND", "Результатов не найдено");
-define("LAN_UI_DROPZONE_DROP_FILES", "Для загрузки перетащите файлы сюда");
-define("LAN_DOWNLOAD_COMPLETE", "Загрузка завершена!");
-define("LAN_UI_FILTER_SEARCH_IN_FIELD", "Поиск по Полю");
-define("LAN_ROBOTS", "Роботы");
-define("LAN_ROBOTS_NOINDEX", "Запретить поисковым системам индексировать этот элемент.");
-define("LAN_ROBOTS_NOFOLLOW", "Запретить поисковым системам переходить по ссылкам в этом элементе.");
-define("LAN_ROBOTS_NOARCHIVE", "Запретить отображение кэшированных копий этого элемента в результатах поиска.");
-define("LAN_ROBOTS_NOIMAGE", "Запретить поисковым системам индексировать изображения этого элемента.");
-define("LAN_NAVIGATION", "Навигация");
-define("LAN_NAVIGATION_LINKS", "Навигационные Ссылки");
-define("LAN_PAGINATION", "Нумерация страниц");
-define("LAN_X_CHARS_REMAINING", "[x] символов. требуется");
-define("LAN_UI_BATCH_NOW", "Текущие Дата/Время");
-define("LAN_RELATIONSHIP", "Отношения");
-define("LAN_RELATIONSHIP_HELP", "Необязательный атрибут 'rel'. Запятая - разделитель.");
-define("LAN_NO_SCRIPT_ACCESS", "You don't have permission to use [script] tags.");
-define("LAN_NO_SCRIPT_ACCESS_ASK", "If you believe this is an error, please ask the main administrator to grant you script access via [b]Preferences > Content Filters[/b]");
-define("LAN_UI_FILTER_TODAY", "Сегодня");
-define("LAN_UI_FILTER_THIS_WEEK", "Эта неделя");
-define("LAN_UI_FILTER_THIS_MONTH", "Этот месяц");
-define("LAN_UI_FILTER_THIS_YEAR", "Этот год");
-define("LAN_SEARCH_ENGINES_X_LIMIT", "Read by search engines. Maximum [x] characters");
-define("LAN_META_TITLE", "Meta Title");
-define("LAN_META_DESCRIPTION", "Meta Description");
-define("LAN_SYSTEM_NOTIFICATIONS_X", "[x] Системное(ые) уведомление(я)");
-define("LAN_PHP_OUTDATED", "В настоящее время на вашем сайте используется [устаревшая версия PHP], что может представлять угрозу безопасности. Если ваши плагины позволяют это сделать, мы рекомендуем обновить их до [x], чтобы обеспечить безопасность и актуальность вашего сайта.");
-define("LAN_DATABASE_UPDATE", "Для вашей базы данных доступно обновление. Мы рекомендуем [запустить это обновление] как можно скорее, чтобы обеспечить безопасность и актуальность вашей базы данных.");
-define("ADLAN_REFUSED_TOKEN_MISSING", "Этот запрос не был выполнен, так как он не содержал токен безопасности. Используйте элементы управления панели администратора, а не закладку или ссылку на другом сайте.");
-define("ADLAN_SITEURL_NO_HOST", "URL-адрес сайта не содержит веб-адреса. Укажите полный адрес, который используют посетители, включая http:// или https://, в разделе Админпанель -> Параметры -> Информация о сайте. Пока он не указан, ссылки, создаваемые там, где нет входящего запроса, из которого можно взять адрес (например, в письмах, отправляемых запланированной задачей), записываются как относительные пути и не будут работать вне сайта.");
-define("ADLAN_SITE_FOLDER_NOTICE", "Пока на этом сайте работала затронутая версия e107, файлы сохранялись в неправильную папку сайта [x]. Объедините их с папкой этого сайта на странице [y].");
-define("ADLAN_SITE_FOLDER_NOTICE_LINK", "Мультисайт");
+Ниже приведен список файлов, которые могут быть потенциально опасны:",
+    'LAN_CREATE' => "Создать",
+    'LAN_MANAGE' => "Управление",
+    'LAN_UPDATE' => "Обновить",
+    'LAN_UPDATES' => "Обновления",
+    'LAN_INSTALLED' => "Установлен",
+    'LAN_LAST_UPDATED' => "Последнее обновление",
+    'LAN_UPDATE_AVAILABLE' => "Доступно обновление",
+    'LAN_ADD' => "Добавить",
+    'LAN_REMOVE' => "Удалить",
+    'LAN_ADD_MORE' => "Добавить еще",
+    'LAN_MULTIPLE_CHOICE' => "Множественный выбор",
+    'LAN_SAVE' => "Сохранить",
+    'LAN_SAVED' => "Сохранено",
+    'LAN_SETSAVED' => "Ваши настройки были сохранены",
+    'LAN_NOCHANGE_NOTSAVED' => "Осталось без изменений - не сохранено",
+    'LAN_CONFIRMDEL' => "Подтвердите, что вы хотите удалить",
+    'LAN_ERRORS' => "Ошибки",
+    'LAN_MESSAGES' => "Сообщения",
+    'LAN_DATA' => "Данные",
+    'LAN_OPTIONS' => "Опции",
+    'LAN_BASIC_OPTIONS' => "Основные параметры",
+    'LAN_PREFS' => "Параметры",
+    'LAN_DELETED' => "Успешно удалено",
+    'LAN_UPDATED' => "Успешно обновлено",
+    'LAN_CREATED' => "Успешно создано",
+    'LAN_CREATED_FAILED' => "Не удалось создать",
+    'LAN_DELETED_FAILED' => "Не удалось удалить",
+    'LAN_UPDATED_FAILED' => "Не удалось обновить",
+    'LAN_NO_CHANGE' => "Обновление не удалось, так как никакие изменения не были внесены.",
+    'LAN_TRY_AGAIN' => "Пожалуйста, попробуйте снова",
+    'LAN_NEVER' => "Не истекает",
+    'LAN_PRUNE' => "Удалить",
+    'LAN_RESET' => "Сброс",
+    'LAN_CLEAR' => "Очистить",
+    'LAN_ADD_ALL' => "Добавьте все",
+    'LAN_CLEAR_ALL' => "Очистить все",
+    'LAN_CLICK_HERE' => "НАЖМИТЕ ЗДЕСЬ",
+    'LAN_UNKNOWN' => "Неизвестно",
+    'LAN_ALL' => "Все",
+    'LAN_IMPORT' => "Импорт",
+    'LAN_NOTWRITABLE' => " Недоступен для записи, нужно установить права CHMOD 777 для файла или каталога.",
+    'LAN_NOTREADABLE' => "Недоступен для чтения",
+    'LAN_MISSING' => "Отсутствует",
+    'LAN_UNUSED' => "Неиспользуемые",
+    'LAN_SESSION' => "Сессия",
+    'LAN_TOOLTIP' => "Всплывающая подсказка",
+    'LAN_TIME' => "Время",
+    'LAN_EMPTY' => "В базе данных еще нет записей",
+    'LAN_EXISTING' => "Существующие записи",
+    'LAN_DEFAULT_TABLE_DATA' => "Добавить в таблицу данные по умолчанию:",
+    'LAN_CONFDELETE' => "Подтвердить удаление",
+    'LAN_PLUGIN' => "Плагины",
+    'LAN_PLUGIN_FOLDER' => "Каталог плагинов",
+    'LAN_THEMES' => "Темы",
+    'LAN_THEME' => "Тема",
+    'LAN_CORE' => "Ядро",
+    'LAN_LATEST_e107_NEWS' => "Новости официального сайта е107",
+    'LAN_WEBSITE_STATUS' => "Статистика сайта",
+    'LAN_STATS' => "Статистика",
+    'LAN_ONLINE' => "Онлайн",
+    'LAN_ORDER' => "Последовательность",
+    'LAN_ASC' => "ПО ВОЗРАСТАНИЮ",
+    'LAN_DESC' => "ПО УБЫВАНИЮ",
+    'LAN_SELECT' => "Выбор...",
+    'LAN_ADMIN' => "Администратор",
+    'LAN_ROOT' => "Root",
+    'LAN_LINE' => "Строка",
+    'LAN_SHORTCODES' => "Шорткоды",
+    'LAN_DISPLAYOPT' => "Изменить параметры отображения",
+    'LAN_TIMESTAMP' => "Время",
+    'LAN_PAGE' => "Страница",
+    'LAN_AGENT' => "АГЕНТ",
+    'LAN_LANG' => "Язык",
+    'LAN_APPROVE' => "Одобрить",
+    'LAN_OPTIONAL' => "Необязательно",
+    'LAN_INACTIVE' => "Не активен",
+    'LAN_ACTIVATE' => "Активировать",
+    'LAN_ACCEPT' => "Утвердить",
+    'LAN_PASSWORD_WARNING' => "Настоятельно рекомендуется, чтобы вы [изменили кодировку пароля] на PHP по умолчанию. (Хэши паролей будут автоматически обновляться во время входа поьзователя в систему.)",
+    'LAN_PENDING' => "Не утверждено",
+    'LAN_SUBMITTED' => "Отправленые",
+    'LAN_POSTED_BY_X' => "Автор сообщения [x] [y]",
+    'LAN_VIEW_ALL' => "Смотреть все",
+    'LAN_BAN' => "Запрет",
+    'LAN_PATH' => "Путь",
+    'LAN_UPLOAD' => "Загрузки на сервер",
+    'LAN_UPLOADS' => "Загрузка файлов",
+    'LAN_UPLOAD_IMAGES' => "Загрузить изображения",
+    'LAN_UPLOAD_FILES' => "Загрузить файлы",
+    'LAN_UPLOAD_ADDFILE' => "Добавить другой файл",
+    'LAN_UPLOAD_CONFIRM' => "Любые несохраненные изменения будут потеряны. Продолжить?",
+    'LAN_UPLOAD_777' => "Каталог отсутствует или не открыт для записи, установите CHMOD 777 для следующего каталога перед загрузкой на сервер:",
+    'LAN_UPLOAD_SERVEROFF' => "Этот параметр отключен, так как загрузка файлов не включена на вашем сервере",
+    'LAN_WIDTH' => "Ширина",
+    'LAN_HEIGHT' => "Высота",
+    'LAN_ON' => "Да",
+    'LAN_OFF' => "Нет",
+    'LAN_DISABLE' => "Отключить",
+    'LAN_DISABLED' => "Выключено",
+    'LAN_ENABLE' => "Включить",
+    'LAN_ENABLED' => "Включено",
+    'LAN_BOOL_REVERSE' => "Инвертировать",
+    'LAN_DETAILS' => "Подробнее",
+    'LAN_NOT_AVAILABLE' => "Недоступно",
+    'LAN_AUTO_GENERATED' => "Автоматически генерируемые",
+    'LAN_AUTOMATION' => "Автоматически",
+    'LAN_PRESET_CONFIRMSAVE' => "Сохранить для этой страницы текущие значения формы как значения по умолчанию?",
+    'LAN_CONFIGURE' => "Настройка",
+    'LAN_NOPERMISSION' => "нет достаточных прав",
+    'LAN_NO_ADMIN_PERMISSION' => "У Вас нет прав администратора для [x]",
+    'LAN_CREDITS' => "Благодарности",
+    'LAN_NEWVERSION' => "Доступна новая версия 107 v[x]",
+    'LAN_CHECKALL' => "Выбрать все",
+    'LAN_UNCHECKALL' => "Отменить выбор",
+    'LAN_DELCHECKED' => "Удалить выбранное",
+    'LAN_USERCLASS' => "Классы юзеров",
+    'LAN_MANAGER' => "Управление классом",
+    'LAN_HELP' => "Справка",
+    'LAN_CUSTOM' => "Свои настройки",
+    'LAN_MENULAYOUT' => "Шаблон Меню",
+    'LAN_MEDIAMANAGER' => "Медиа",
+    'LAN_MOREINFO' => "Подробнее...",
+    'LAN_COMMENTMAN' => "Комментарии",
+    'LAN_FILTER' => "Фильтр",
+    'LAN_STATUS' => "Текущее состояние",
+    'LAN_URL' => "URL-адрес",
+    'LAN_OWNER' => "Владелец",
+    'LAN_PURCHASE' => "Купить",
+    'LAN_DOWNLOADING' => "Загрузка",
+    'LAN_ID' => "ИД",
+    'LAN_TEST' => "Проверить",
+    'LAN_VISIBILITY' => "Видимость",
+    'LAN_VISIBLE_TO' => "Видно только",
+    'LAN_PARENT' => "Родитель",
+    'LAN_ICON' => "Значок",
+    'LAN_LOADING' => "Загрузка...",
+    'LAN_RUN' => "Начать",
+    'LAN_SEFURL' => "ЧПУ (sef-url)",
+    'LAN_COPY' => "Скопировать",
+    'LAN_KEYWORDS' => "Ключевые слова",
+    'LAN_TEMPLATE' => "Шаблон отображения",
+    'LAN_TEMPLATES' => "Шаблоны",
+    'LAN_DEMO_FORBIDDEN' => "В демонстрационном режиме изменения страницы невозможны",
+    'LAN_COPYRIGHT' => "Авторское право",
+    'LAN_MANAGEPERMS' => "Управление правами доступа",
+    'LAN_PING' => "Пинг",
+    'LAN_START' => "Дата начала",
+    'LAN_END' => "Дата окончания",
+    'LAN_PREVIEW' => "Предпросмотр",
+    'LAN_CREATE_CATEGORY' => "Создать категорию",
+    'LAN_CREATE_ITEM' => "Создать элемент",
+    'LAN_SECURITYL_0' => "Искaтель приключений (зaщитa отключенa)",
+    'LAN_SECURITYL_5' => "Средний",
+    'LAN_SECURITYL_7' => "Высокий",
+    'LAN_SECURITYL_9' => "Параноик",
+    'LAN_SECURITYL_10' => "Безумный",
+    'LAN_BATCH_LABEL_SELECTED' => "Отмеченное...",
+    'LAN_BATCH_LABEL_PREFIX' => "Изменить",
+    'LAN_LABEL_LABEL_SELECTED' => "Фильтр",
+    'LAN_FILTER_LABEL_PREFIX' => "Фильтр -",
+    'LAN_FILTER_LABEL_DISPLAYALL' => "Показать все",
+    'LAN_FILTER_LABEL_CLEAR' => "Очистить фильтр",
+    'LAN_FILTER_LABEL_TYPED' => "(введенные)",
+    'LAN_UI_NOPID_ERROR' => "Не установлен [b]Primary ID[/b]",
+    'LAN_UI_BATCHDEL_ERROR' => "Пакетное удаление не допускается!",
+    'LAN_UI_404_BODY_ERROR' => "Запрошенная страница не найдена!",
+    'LAN_UI_404_TITLE_ERROR' => "Страница не найдена",
+    'LAN_UI_404_METHOD_ERROR' => "Действие [x] не найдено!",
+    'LAN_UI_INVALID_TOKEN_ERROR' => "Несанкционированный доступ - неверный или отсутствующий токен безопасности.",
+    'LAN_UI_403_BODY_ERROR' => "Доступ к запрашиваемой странице запрещен",
+    'LAN_UI_403_TITLE_ERROR' => "Доступ запрещен",
+    'LAN_UI_FORM_METHOD_ERROR' => "ФАТАЛЬНАЯ ошибка: Имя поля [x] недопустимо. Пожалуйста, переименуйте ключ [x] в полях и (если необходимо) в таблице БД.",
+    'LAN_UNKNOWN_ERROR' => "Неизвестная ошибка",
+    'LAN_SQL_ERROR' => "Ошибка SQL",
+    'LAN_UI_BATCH_UPDATE_SUCCESS' => "[x] установлен для записей [y].",
+    'LAN_UI_BATCH_REVERSED_SUCCESS' => "[x] записи успешно изменены.",
+    'LAN_UI_BATCH_BOOL_SUCCESS' => "[x] записей успешно обновлены.",
+    'LAN_UI_BATCH_DEATTACH_SUCCESS' => "[x] удалено из записей [y].",
+    'LAN_UI_BATCH_ROWS_NO_LONGER_LISTED' => "Выбранные записи ([x]) больше не находятся в этом списке и остались без изменений.",
+    'LAN_UI_EDIT_LABEL' => "Обновление записи #[x]",
+    'LAN_UI_CREATE_LABEL' => "Создать новую запись",
+    'LAN_UI_PREF_LABEL' => "Параметры",
+    'LAN_UI_DELETE_LABEL' => "Подтверждение удаления",
+    'LAN_UI_DELETE_WARNING' => "Вы собираетесь удалить [x] из количества записей. Пожалуйста, подтвердите удаление.",
+    'LAN_UI_BATCH_CREATELINK' => "Создать ссылку",
+    'LAN_UI_CHANGE_REFUSED_NO_ARCHIVE' => "Запись [x] оставлена без изменений: ее предыдущие значения не удалось сохранить в истории администрирования.",
+    'LAN_UI_HISTORY_UTF8_SUBSTITUTED' => "Запись [x] содержит байты, которые не являются корректным текстом. В копии в истории администрирования они заменены, поэтому восстановление этой записи не вернет исходные байты.",
+    'LAN_UI_DELETED' => "[x] записи успешно удалены!",
+    'LAN_UI_DELETED_FAILED' => "[x] записи не найдены и не удаляются!",
+    'LAN_UI_DELETE_REFUSED_NO_ARCHIVE' => "Запись [x] не удалена: удаление не удалось сохранить в истории администрирования.",
+    'LAN_UI_FILE_DELETED' => "[x] файл успешно удален!",
+    'LAN_UI_FILE_DELETED_FAILED' => "Не удается удалить [x]! Удалите этот файл вручную.",
+    'LAN_UI_BATCH_EXPORT' => "Экспорт",
+    'LAN_UI_USING_DATABASE_TABLE' => "Таблицы базы данных с помощью [x]",
+    'LAN_UI_TOTAL_RECORDS' => "Всего записей: [x]",
+    'LAN_UI_FILTER_PAST_HOUR' => "За последний час",
+    'LAN_UI_FILTER_PAST_24_HOURS' => "За последние 24 часа",
+    'LAN_UI_FILTER_PAST_WEEK' => "На прошлой неделе",
+    'LAN_UI_FILTER_PAST_MONTH' => "В прошлом месяце",
+    'LAN_UI_FILTER_PAST_XMONTHS' => "Последние [x] Месяцев",
+    'LAN_UI_FILTER_PAST_YEAR' => "В прошлом году",
+    'LAN_USER_MANAGEALL' => "Управление пользователями, классами и дополнительными полями",
+    'LAN_USER_LIST' => "Список пользователей",
+    'LAN_USER_QUICKADD' => "Добавить пользователя",
+    'LAN_USER_NOT_FOUND' => "Пользователь не найден",
+    'LAN_USER_PRUNE' => "Удаление пользователя",
+    'LAN_USER_OPTIONS' => "Параметры пользователя",
+    'LAN_USER_RANKS' => "Рейтинг пользователей",
+    'LAN_CONTROL_PANEL' => "[x] Панель Управления",
+    'LAN_CUSTOM_URL' => "URL-адрес",
+    'LAN_CUSTOM_URL_DISABLED' => "Отключено или ввести URL",
+    'LAN_GENERAL' => "Основные",
+    'LAN_GEN_PW' => "Сгенерировать пароль",
+    'LAN_DISPL_PW' => "Показать пароль",
+    'LAN_WILL_OVERWRITE_SEF' => "Перезапишет текущий SEF URL",
+    'LAN_CAPTION' => "Заголовок",
+    'LAN_LIMIT' => "Ограничение",
+    'LAN_BASIC' => "Основное",
+    'LAN_EXTENDED' => "Дополнительное",
+    'LAN_ADVANCED' => "Расширенное",
+    'LAN_DISPLAY' => "Отображение",
+    'LAN_FOLDER' => "Каталог",
+    'LAN_PERSONALIZE_ICONS' => "Показывать иконки",
+    'LAN_PERSONALIZE_MENUS' => "Показывать меню",
+    'LAN_LATEST_COMMENTS' => "Новые комментарии",
+    'LAN_COMMENTS_ALLOWED' => "Комментарии разрешены",
+    'LAN_PERSONALIZE' => "Персонализация",
+    'LAN_SETTINGS_NOT_SAVED_NO_CHANGES_MADE' => "Настройки не сохранены, так как не было внесено никаких изменений",
+    'LAN_DASHBOARD_LAYOUT' => "Тема панели управления",
+    'LAN_UNAVAILABLE' => "Недоступно",
+    'LAN_UNINSTALL' => "Удалить",
+    'LAN_NO_LABEL_PROVIDED' => "Ярлык отсустствует",
+    'LAN_NOT_FOUND' => "Не найдено!",
+    'LAN_FIELD' => "Поле",
+    'LAN_MAINTENANCE' => "Техобслуживание",
+    'LAN_RETURN_TO_FRONT_PANEL' => "Вернуться к панели управления",
+    'LAN_CHANGE_LANGUAGE' => "Изменить локализацию",
+    'LAN_NEWER_VERSION_OF_X' => "Новая версия [x] [y] доступна для скачивания.",
+    'LAN_ITEM' => "Элемент",
+    'LAN_LOCK' => "Отключить",
+    'LAN_SYSTEM_USER' => "Пользователь системы",
+    'LAN_ENGINE' => "Метод размещения камментов",
+    'LAN_SOURCE' => "Источник",
+    'LAN_UPGRADING' => "Обновить?",
+    'LAN_DONT_SHOW_AGAIN' => "Больше не показывать это сообщение",
+    'LAN_ERROR_CONNECTION' => "Не удается подключиться для обновлений. Проверьте настройки брандмауэра, или подключение к Интернету.",
+    'LAN_UI_X_CANT_EQUAL_Y' => "[x] не может быть таким же, как [y]",
+    'LAN_UI_VIEW_GRID_LABEL' => "Просмотр грида",
+    'LAN_UI_VIEW_LIST_LABEL' => "Просмотр списка",
+    'LAN_CHECKING_FOR_UPDATES' => "Проверка обновлений",
+    'LAN_UI_FILTER_NEXT_HOUR' => "В следующий час",
+    'LAN_UI_FILTER_NEXT_24_HOURS' => "В следующие 24 часа",
+    'LAN_UI_FILTER_NEXT_WEEK' => "В следующую неделю",
+    'LAN_UI_FILTER_NEXT_MONTH' => "В следующий месяц",
+    'LAN_UI_FILTER_NEXT_XMONTHS' => "Следующие [x] Месяцы",
+    'LAN_UI_FILTER_NEXT_YEAR' => "В следующем году",
+    'LAN_UI_FILTER_IS_EMPTY' => "Не указано",
+    'LAN_RECALCULATE_COMMENT_COUNT' => "Пересчитать количество комментариев",
+    'LAN_SUCC_RECALCULATE_COMMENT_COUNT' => "Комментарии успешно пересчитаны!",
+    'LAN_NO_RESULTS_FOUND' => "Результатов не найдено",
+    'LAN_UI_DROPZONE_DROP_FILES' => "Для загрузки перетащите файлы сюда",
+    'LAN_DOWNLOAD_COMPLETE' => "Загрузка завершена!",
+    'LAN_UI_FILTER_SEARCH_IN_FIELD' => "Поиск по Полю",
+    'LAN_ROBOTS' => "Роботы",
+    'LAN_ROBOTS_NOINDEX' => "Запретить поисковым системам индексировать этот элемент.",
+    'LAN_ROBOTS_NOFOLLOW' => "Запретить поисковым системам переходить по ссылкам в этом элементе.",
+    'LAN_ROBOTS_NOARCHIVE' => "Запретить отображение кэшированных копий этого элемента в результатах поиска.",
+    'LAN_ROBOTS_NOIMAGE' => "Запретить поисковым системам индексировать изображения этого элемента.",
+    'LAN_NAVIGATION' => "Навигация",
+    'LAN_NAVIGATION_LINKS' => "Навигационные Ссылки",
+    'LAN_PAGINATION' => "Нумерация страниц",
+    'LAN_X_CHARS_REMAINING' => "[x] символов. требуется",
+    'LAN_UI_BATCH_NOW' => "Текущие Дата/Время",
+    'LAN_RELATIONSHIP' => "Отношения",
+    'LAN_RELATIONSHIP_HELP' => "Необязательный атрибут 'rel'. Запятая - разделитель.",
+    'LAN_NO_SCRIPT_ACCESS' => "You don't have permission to use [script] tags.",
+    'LAN_NO_SCRIPT_ACCESS_ASK' => "If you believe this is an error, please ask the main administrator to grant you script access via [b]Preferences > Content Filters[/b]",
+    'LAN_UI_FILTER_TODAY' => "Сегодня",
+    'LAN_UI_FILTER_THIS_WEEK' => "Эта неделя",
+    'LAN_UI_FILTER_THIS_MONTH' => "Этот месяц",
+    'LAN_UI_FILTER_THIS_YEAR' => "Этот год",
+    'LAN_SEARCH_ENGINES_X_LIMIT' => "Read by search engines. Maximum [x] characters",
+    'LAN_META_TITLE' => "Meta Title",
+    'LAN_META_DESCRIPTION' => "Meta Description",
+    'LAN_SYSTEM_NOTIFICATIONS_X' => "[x] Системное(ые) уведомление(я)",
+    'LAN_PHP_OUTDATED' => "В настоящее время на вашем сайте используется [устаревшая версия PHP], что может представлять угрозу безопасности. Если ваши плагины позволяют это сделать, мы рекомендуем обновить их до [x], чтобы обеспечить безопасность и актуальность вашего сайта.",
+    'LAN_DATABASE_UPDATE' => "Для вашей базы данных доступно обновление. Мы рекомендуем [запустить это обновление] как можно скорее, чтобы обеспечить безопасность и актуальность вашей базы данных.",
+    'LAN_HISTORY' => "История",
+    'LAN_EMULATION_MODE' => "Режим эмуляции прав",
+    'LAN_EMULATION_EMULATING' => "Эмуляция:",
+    'LAN_EMULATION_USERCLASSES' => "Классы пользователей:",
+    'LAN_EMULATION_ADMINPERMS' => "Права администратора:",
+    'LAN_EMULATION_TEMPORARY' => "Эмуляция прав временная. Ваша учетная запись не меняется, а эмуляция завершается при выходе из системы.",
+    'LAN_EMULATION_STOP' => "Остановить эмуляцию",
+    'ADLAN_REFUSED_TOKEN_MISSING' => "Этот запрос не был выполнен, так как он не содержал токен безопасности. Используйте элементы управления панели администратора, а не закладку или ссылку на другом сайте.",
+    'ADLAN_SITEURL_NO_HOST' => "URL-адрес сайта не содержит веб-адреса. Укажите полный адрес, который используют посетители, включая http:// или https://, в разделе Админпанель -> Параметры -> Информация о сайте. Пока он не указан, ссылки, создаваемые там, где нет входящего запроса, из которого можно взять адрес (например, в письмах, отправляемых запланированной задачей), записываются как относительные пути и не будут работать вне сайта.",
+    'ADLAN_SITE_FOLDER_NOTICE' => "Пока на этом сайте работала затронутая версия e107, файлы сохранялись в неправильную папку сайта [x]. Объедините их с папкой этого сайта на странице [y].",
+    'ADLAN_SITE_FOLDER_NOTICE_LINK' => "Мультисайт",
+    'ADLAN_PRIVACY_TIER_DARK_NO_CONTACT' => "Уровень конфиденциальности этого сайта — «Без соединения с e107.org», поэтому e107 не обращается к e107.org и к сайтам загрузок проекта e107. Уровень задается в разделе Админпанель -> Настройки -> Конфиденциальность.",
+    'ADLAN_PRIVACY_PAGE' => "Конфиденциальность",
+    'ADLAN_PRIVACY_PAGE_DESCRIPTION' => "Укажите, когда e107 может обращаться к проекту e107",
+];

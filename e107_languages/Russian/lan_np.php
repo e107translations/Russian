@@ -10,18 +10,20 @@
 +---------------------------------------------------------------+
 */
 
-define("NP_1", "Предыдущая");
-define("NP_2", "Следующая");
-define("LAN_NP_FIRST", "Первая");
-define("LAN_NP_URLFIRST", "Перейти к первой");
-define("LAN_NP_PREVIOUS", "предыдущая");
-define("LAN_NP_URLPREVIOUS", "Перейти к предыдущей");
-define("LAN_NP_NEXT", "следующая");
-define("LAN_NP_URLNEXT", "Перейти на следующую");
-define("LAN_NP_LAST", "последняя");
-define("LAN_NP_URLLAST", "Перейти к последней");
-define("LAN_NP_GOTO", "Перейти на страницу [x]");
-define("LAN_NP_URLCURRENT", "Эта страница");
-define("NP_CAPTION", "Страница [x] из [y]");
 
-?>
+
+return [
+    'NP_1' => "Предыдущая",
+    'NP_2' => "Следующая",
+    'LAN_NP_FIRST' => "Первая",
+    'LAN_NP_URLFIRST' => "Перейти к первой",
+    'LAN_NP_PREVIOUS' => "предыдущая",
+    'LAN_NP_URLPREVIOUS' => "Перейти к предыдущей",
+    'LAN_NP_NEXT' => "следующая",
+    'LAN_NP_URLNEXT' => "Перейти на следующую",
+    'LAN_NP_LAST' => "последняя",
+    'LAN_NP_URLLAST' => "Перейти к последней",
+    'LAN_NP_GOTO' => "Перейти на страницу [x]",
+    'LAN_NP_URLCURRENT' => "Эта страница",
+    'NP_CAPTION' => "Страница [x] из [y]",
+];

@@ -18,4 +18,6 @@ define("LDAPLAN_11", "Предупреждение: Похоже, что ldap м
 define("LDAPLAN_12", "Тип сервера");
 define("LDAPLAN_13", "Параметры обновления");
 define("LDAPLAN_14", "OU для объявления (например, ou = itdept)");
+define("SHOW_COPY_HELP", TRUE);
+define("SHOW_CONVERSION_HELP", TRUE);
 define("LAN_AUTHENTICATE_HELP", "Этот метод может использоваться для аутентификации против большинства серверов LDAP, включая Novell\ в eDirectory и Microsoft\ в Active Directory. Он требует, что PHP\ в LDAP расширение загружается. Обратитесь к wiki для получения дополнительной информации.");

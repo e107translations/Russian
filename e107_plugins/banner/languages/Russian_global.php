@@ -10,5 +10,6 @@
 
 define("LAN_PLUGIN_BANNER_NAME", "Баннеры");
 define("LAN_PLUGIN_BANNER_DESCRIPTION", "Добавляет рекламные баннеры");
+define("LAN_PLUGIN_BANNER_PERMISSION", "Баннеры, клиенты и кампании, включая баннерные файлы HTML и JavaScript");
 
 ?>

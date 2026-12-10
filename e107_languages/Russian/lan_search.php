@@ -100,5 +100,6 @@ define("LAN_SEARCH_77", "Отписался на странице профиля
 define("LAN_SEARCH_98", "Новости");
 define("LAN_SEARCH_201", "Просьба пересмотреть ваш поисковый запрос");
 define("LAN_SEARCH_202", "Переключиться в расширенный режим");
+define("LAN_SEARCH_ADVANCED_ONE_TYPE_ONLY", "Выберите один тип поиска, чтобы увидеть его расширенные параметры.");
 define("LAN_PLUGIN_PAGE_BOCHAP",  "Поиск в Книге/Главе");
 ?>

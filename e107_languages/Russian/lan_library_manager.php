@@ -28,5 +28,6 @@ define("LAN_LIBRARY_MANAGER_29", "Путь к библиотеке");
 define("LAN_LIBRARY_MANAGER_30", "Настройки CDN");
 define("LAN_LIBRARY_MANAGER_31", "Использовать CDN для библиотек ядра");
 define("LAN_LIBRARY_MANAGER_32", "CDN-провайдер");
+define("LAN_LIBRARY_MANAGER_FRONT_END", "Фронтенд: [x]");
 
 ?>

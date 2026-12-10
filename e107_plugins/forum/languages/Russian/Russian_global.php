@@ -11,5 +11,6 @@ define("FORUM_LAN_URL_DEFAULT_DESCR", "URL-адреса типа «GET» без 
 
 define("FORUM_LAN_URL_REWRITE_LABEL", "ЧПУ URLы Форума (В СТАДИИ РАЗРАБОТКИ)");
 define("FORUM_LAN_URL_REWRITE_DESCR", "Примеры:<br />В СТАДИИ РАЗРАБОТКИ");
+define("LAN_PLUGIN_FORUM_PERMISSION", "Форумы, их сообщения, правила, настройки и модераторы, а также жалобы на сообщения");
 
 ?>

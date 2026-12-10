@@ -27,5 +27,6 @@ define("RATELAN_FAIR", "Удовлетворительно");
 define("RATELAN_GOOD", "Хорошо");
 define("RATELAN_VERYGOOD", "Очень хорошо");
 define("RATELAN_EXCELLENT", "Отлично");
+define("RATELAN_REFUSED_TOKEN_MISSING", "Ваш голос не учтен, так как ссылка не содержала токен безопасности. Голосуйте в блоке оценки на самой странице, а не через закладку или ссылку на другом сайте.");
 
 ?>

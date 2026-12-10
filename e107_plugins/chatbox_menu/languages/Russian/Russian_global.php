@@ -18,5 +18,6 @@ define("NT_LAN_CB_3", "Автор ");
 // define("NT_LAN_CB_4", "IP Address");
 define("NT_LAN_CB_5", "Пост");
 define("NT_LAN_CB_6", "Добавлен пост в чате");
+define("LAN_PLUGIN_CHATBOX_MENU_PERMISSION", "Настройки чата и его модераторы, а также очистка сообщений");
 
 ?>

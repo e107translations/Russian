@@ -26,5 +26,7 @@ define("LAN_EFORM_013", "перейти к списку");
 define("LAN_EFORM_014", "создать другой");
 define("LAN_EFORM_015", "править текущий");
 define("LAN_EFORM_016", "После отправки:");
+define("LAN_EFORM_COPY", "Скопировать");
+define("LAN_EFORM_COPIED", "Скопировано");
 
 ?>

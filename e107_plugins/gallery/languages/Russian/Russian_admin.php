@@ -85,4 +85,11 @@ return [
     'LAN_GALLERY_ADMIN_69' => "Facebook",
     'LAN_GALLERY_ADMIN_70' => "Подключать prettyPhoto глобально",
     'LAN_GALLERY_ADMIN_71' => "Атрибут prettyPhoto (hook)",
+    'LAN_GALLERY_ADMIN_72' => "Сортировка категорий",
+    'LAN_GALLERY_ADMIN_73' => "ID категории ASC",
+    'LAN_GALLERY_ADMIN_74' => "ID категории DESC",
+    'LAN_GALLERY_ADMIN_75' => "Название категории ASC",
+    'LAN_GALLERY_ADMIN_76' => "Название категории DESC",
+    'LAN_GALLERY_ADMIN_77' => "Порядок категорий ASC",
+    'LAN_GALLERY_ADMIN_78' => "Порядок категорий DESC",
 ];

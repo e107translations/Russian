@@ -80,6 +80,7 @@ return [
     'RSS_LAN_ADMIN_31' => "Лимит записей rss трансляции обновлен",
     'RSS_LAN_ADMIN_32' => "",
     'RSS_LAN_ADMIN_33' => "Показывать картинку в трансляции новостей?",
+    'RSS_LAN_ADMIN_34' => "Включить отдельные ленты для каждой категории новостей?",
     'RSS_LAN_0' => "RSS",
     'RSS_LAN_2' => "@nospam.com",
     'RSS_LAN_3' => "noauthor@nospam.com",

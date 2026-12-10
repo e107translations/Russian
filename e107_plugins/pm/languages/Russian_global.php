@@ -31,5 +31,7 @@ return [
     'LAN_PLUGIN_PM_DEL' => "Удалить ЛС",
     'LAN_PLUGIN_PM_ATTACHMENT' => "Вложения",
     'LAN_PLUGIN_PM_SIZE' => "Размер",
+    'LAN_PLUGIN_PM_NAV' => "Личные сообщения",
+    'LAN_PLUGIN_PM_UNREAD' => "не прочитано",
     'LAN_PLUGIN_PM_PERMISSION' => "Настройки, квоты и очистка личных сообщений, а также чтение сообщений всех пользователей",
 ];

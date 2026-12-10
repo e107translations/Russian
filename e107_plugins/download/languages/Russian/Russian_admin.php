@@ -166,7 +166,7 @@ return [
     'LAN_DL_SECURITY_MODE_NONE' => "Нет (по умлчанию)",
     'LAN_DL_SECURITY_MODE_NGINX_SECURELINKMD5' => "NGINX secure_link_md5",
     'LAN_DL_SECURITY_NGINX_SUPPORTED_VARIABLES_TOGGLE' => "Просмотр поддерживаемых NGINX переменных",
-    'LAN_DL_SECURITY_NGINX_SECURELINKMD5_EXPRESSION' => "<a target='_blank' href='https://nginx.org/ru/docs/http/ngx_http_secure_link_module.html#secure_link_md5'>NGINX secure_link_md5 выражение</a>",
+    'LAN_DL_SECURITY_NGINX_SECURELINKMD5_EXPRESSION' => "[NGINX secure_link_md5 выражение]",
     'LAN_DL_SECURITY_NGINX_SECURELINKMD5_EXPRESSION_HELP' => "Выражение, которое вы прописали в настройках сервера",
     'LAN_DL_SECURITY_LINK_EXPIRY' => "Время действия ссылки в секундах",
     'LAN_DL_SECURITY_LINK_EXPIRY_HELP' => "Время в секундах, в течение которого созданная ссылка на загрузку доступна. " .

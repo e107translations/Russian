@@ -8,9 +8,9 @@
 
 **Кодировка:**		utf8 without BOM
 
-**Версия перевода:**	Обновленный релиз (обновлено 07-12-2023)
+**Версия перевода:**	Обновленный релиз (обновлено 10-12-2026)
 
-**Совместимость с версиями e107cms:**	2.3.3
+**Совместимость с версиями e107cms:**	2.3.14
 
 **Обсуждение:**         
 
@@ -25,9 +25,9 @@
 
 **Charset:**		utf8 without BOM
 
-**Translation version:**	Latest stable release (last update 12-07-2023)
+**Translation version:**	Latest stable release (last update 12-10-2026)
 
-**Version e107cms:**	Compatible with 2.3.3
+**Version e107cms:**	Compatible with 2.3.14
 
 **Discussion:** 
 
